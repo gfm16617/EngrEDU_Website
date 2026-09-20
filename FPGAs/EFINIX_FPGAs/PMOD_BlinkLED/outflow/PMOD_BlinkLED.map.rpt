@@ -1,0 +1,103 @@
+Efinity Synthesis report for project PMOD_BlinkLED
+Version: 2026.1.132
+Generated at: Sep 19, 2026 22:59:51
+Copyright (C) 2013 - 2026  All rights reserved.
+
+Top-level Entity Name : main
+
+family : Trion
+device : T8F81
+project : PMOD_BlinkLED
+root : main
+I,include : C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED
+binary-db : C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.vdb
+insert-ios : 0
+max-carry-cascade : 160
+max_mult : -1
+max_ram : -1
+mode : speed
+output-dir : C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow
+proj_curr_path : C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\PMOD_BlinkLED
+project : PMOD_BlinkLED
+project-xml : C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/PMOD_BlinkLED.xml
+root : main
+work-dir : C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/work_syn
+write-efx-verilog : C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.map.v
+write-premap-module : C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.elab.vdb
+
+File List:
+
+C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\PMOD_BlinkLED\main.v
+
+### ### Report Section Start ### ###
+
+
+### ### EFX_FF CE enables (begin) ### ### ###
+
+Total number of enable signals: 2
+Total number of FFs with enable signals: 9
++---------------+------------------+
+|CE Signal      |Number of FF loads|
++---------------+------------------+
+|SR8/equal_4/n45|                8 |
+|C0/equal_4/n45 |                1 |
++---------------+------------------+
+
+### ### EFX_FF CE enables (end) ### ### ###
+
+### ### EFX_FF SR set/reset (begin) ### ### ###
+
+Total number of set/reset signals: 2
+Total number of FFs with set/reset signals: 46
++---------------+------------------+
+|SR Signal      |Number of FF loads|
++---------------+------------------+
+|C0/equal_4/n45 |               26 |
+|SR8/equal_4/n45|               20 |
++---------------+------------------+
+
+### ### EFX_FF SR set/reset (end) ### ### ###
+
+### ### Module Resource Usage Distribution Estimates (begin) ### ###
+
+**Note: some resources maybe grouped under different hierarchy due to optimization and LUT mapping
+
+Module                       FFs      ADDs      LUTs      RAMs DSP/MULTs
+----------------------       ---      ----      ----      ---- ---------
+main:main                  55(0)     44(0)     17(2)      0(0)      0(0)
+ +C0:counter              27(27)    22(22)      7(7)      0(0)      0(0)
+ +SR8:shiftRegister_8     28(28)    22(22)      8(8)      0(0)      0(0)
+
+### ### Module Resource Usage Distribution Estimates (end) ### ###
+
+
+### ### DSP Usage Report (begin) ### ### ### 
+
+ No DSP in design
+
+### ### Clock Load Distribution Report (begin) ### ###
+
++-----+----------+------------+----------------+
+|Clock|Flip-Flops|Memory Ports|Multipliers/DSPs|
++-----+----------+------------+----------------+
+|clk  |       55 |          0 |              0 |
++-----+----------+------------+----------------+
+
+### ### Clock Load Distribution Report (end) ### ###
+
+### ### Resource Summary (begin) ### ### ### 
+
+INPUT  PORTS    : 	3
+OUTPUT PORTS    : 	12
+
+EFX_ADD                 : 	44
+EFX_LUT4                : 	17
+   1-2  Inputs          : 	4
+   3    Inputs          : 	0
+   4    Inputs          : 	13
+EFX_FF                  : 	55
+EFX_GBUFCE              : 	1
+### ### Resource Summary (end) ### ### ###
+
+Plain synthesis (without verilog dump and post-map checks) time : 0s
+Elapsed synthesis time : 0s

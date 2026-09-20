@@ -1,0 +1,204 @@
+route {
+  driver {
+    cell: "BUTTON[0]"
+    port: "inpad"
+  }
+  sink {
+    cell: "BUTTON[0]~GPIO"
+    port: "IO_inpad"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+route {
+  driver {
+    cell: "BUTTON[0]~GPIO"
+    port: "I"
+  }
+  sink {
+    cell: "BUTTON[0]~GPIO~I"
+    port: "outpad"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+route {
+  driver {
+    cell: "BUTTON[1]"
+    port: "inpad"
+  }
+  sink {
+    cell: "BUTTON[1]~GPIO"
+    port: "IO_inpad"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+route {
+  driver {
+    cell: "BUTTON[1]~GPIO"
+    port: "I"
+  }
+  sink {
+    cell: "BUTTON[1]~GPIO~I"
+    port: "outpad"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+route {
+  driver {
+    cell: "LEDY[0]~GPIO"
+    port: "IO_outpad"
+  }
+  sink {
+    cell: "LEDY[0]"
+    port: "outpad"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+route {
+  driver {
+    cell: "LEDY[0]~GPIO~O"
+    port: "inpad"
+  }
+  sink {
+    cell: "LEDY[0]~GPIO"
+    port: "O"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+route {
+  driver {
+    cell: "LEDY[1]~GPIO"
+    port: "IO_outpad"
+  }
+  sink {
+    cell: "LEDY[1]"
+    port: "outpad"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+route {
+  driver {
+    cell: "LEDY[1]~GPIO~O"
+    port: "inpad"
+  }
+  sink {
+    cell: "LEDY[1]~GPIO"
+    port: "O"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+route {
+  driver {
+    cell: "LEDY[2]~GPIO"
+    port: "IO_outpad"
+  }
+  sink {
+    cell: "LEDY[2]"
+    port: "outpad"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+route {
+  driver {
+    cell: "LEDY[2]~GPIO~O"
+    port: "inpad"
+  }
+  sink {
+    cell: "LEDY[2]~GPIO"
+    port: "O"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+route {
+  driver {
+    cell: "LEDY[3]~GPIO"
+    port: "IO_outpad"
+  }
+  sink {
+    cell: "LEDY[3]"
+    port: "outpad"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+route {
+  driver {
+    cell: "LEDY[3]~GPIO~O"
+    port: "inpad"
+  }
+  sink {
+    cell: "LEDY[3]~GPIO"
+    port: "O"
+  }
+  delay_min: 0
+  delay_max: 0
+  type: FIXED_NET_DELAY
+}
+placed {
+  cell: "BUTTON[0]"
+  custom_site: "PKG_PIN/PKG_PIN_INOUT"
+}
+placed {
+  cell: "BUTTON[1]"
+  custom_site: "PKG_PIN/PKG_PIN_INOUT"
+}
+placed {
+  cell: "LEDY[0]"
+  custom_site: "PKG_PIN/PKG_PIN_INOUT"
+}
+placed {
+  cell: "LEDY[1]"
+  custom_site: "PKG_PIN/PKG_PIN_INOUT"
+}
+placed {
+  cell: "LEDY[2]"
+  custom_site: "PKG_PIN/PKG_PIN_INOUT"
+}
+placed {
+  cell: "LEDY[3]"
+  custom_site: "PKG_PIN/PKG_PIN_INOUT"
+}
+placed {
+  cell: "BUTTON[0]~GPIO"
+  custom_site: "T8_GPIO/T8_GPIO_SLOT0"
+}
+placed {
+  cell: "BUTTON[1]~GPIO"
+  custom_site: "T8_GPIO/T8_GPIO_SLOT0"
+}
+placed {
+  cell: "LEDY[0]~GPIO"
+  custom_site: "T8_GPIO/T8_GPIO_SLOT0"
+}
+placed {
+  cell: "LEDY[1]~GPIO"
+  custom_site: "T8_GPIO/T8_GPIO_SLOT0"
+}
+placed {
+  cell: "LEDY[2]~GPIO"
+  custom_site: "T8_GPIO/T8_GPIO_SLOT0"
+}
+placed {
+  cell: "LEDY[3]~GPIO"
+  custom_site: "T8_GPIO/T8_GPIO_SLOT0"
+}

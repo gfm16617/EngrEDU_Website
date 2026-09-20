@@ -1,0 +1,24 @@
+
+Efinix FPGA Placement and Routing.
+Version: 2026.1.132 
+Date: Sat Sep 19 22:59:55 2026
+
+Copyright (C) 2013 - 2026 Efinix, Inc. All rights reserved.
+ 
+Family: Trion 
+Device: T8F81
+Top-level Entity Name: PMOD_BlinkLED
+Elapsed time for packing: 0 hours 0 minutes 0 seconds
+
+---------- Resource Summary (begin) ----------
+Inputs: 3 / 96 (3.12%)
+Outputs: 12 / 223 (5.38%)
+Clocks: 1 / 16 (6.25%)
+Logic Elements: 73 / 7384 (0.99%)
+	LE: LUTs/Adders: 63 / 7384 (0.85%)
+	LE: Registers: 55 / 5280 (1.04%)
+Memory Blocks: 0 / 24 (0.00%)
+Multipliers: 0 / 8 (0.00%)
+---------- Resource Summary (end) ----------
+
+Elapsed time for placement: 0 hours 0 minutes 0 seconds

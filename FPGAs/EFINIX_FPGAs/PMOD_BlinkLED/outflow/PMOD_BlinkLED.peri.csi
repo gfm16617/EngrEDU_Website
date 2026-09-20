@@ -1,0 +1,150 @@
+CellSiteInst {
+  cell: "BUTTON[0]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOR_02_RESERVED_OUT"
+}
+CellSiteInst {
+  cell: "BUTTON[1]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOR_15_CBUS0"
+}
+CellSiteInst {
+  cell: "LEDY[0]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOL_21_NSTATUS"
+}
+CellSiteInst {
+  cell: "LEDY[1]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOR_37_TEST_N"
+}
+CellSiteInst {
+  cell: "LEDY[2]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOR_16_CTRL7_CBUS1"
+}
+CellSiteInst {
+  cell: "LEDY[3]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOR_17_CTRL6_CBUS2"
+}
+CellSiteInst {
+  cell: "LEDx8[0]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOL_18_CTRL2"
+}
+CellSiteInst {
+  cell: "LEDx8[1]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOL_19_CTRL3"
+}
+CellSiteInst {
+  cell: "LEDx8[2]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOL_17_CLK3"
+}
+CellSiteInst {
+  cell: "LEDx8[3]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOL_16_CLK2"
+}
+CellSiteInst {
+  cell: "LEDx8[4]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOL_15_CLK1"
+}
+CellSiteInst {
+  cell: "LEDx8[5]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOL_14_CLK0"
+}
+CellSiteInst {
+  cell: "LEDx8[6]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOL_13_CTRL1"
+}
+CellSiteInst {
+  cell: "LEDx8[7]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOL_12_CTRL0"
+}
+CellSiteInst {
+  cell: "clk"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOL_20_PLLIN"
+}
+CellSiteInst {
+  cell: "BUTTON[0]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOR_02"
+}
+CellSiteInst {
+  cell: "BUTTON[1]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOR_15"
+}
+CellSiteInst {
+  cell: "LEDY[0]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOL_21"
+}
+CellSiteInst {
+  cell: "LEDY[1]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOR_37"
+}
+CellSiteInst {
+  cell: "LEDY[2]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOR_16"
+}
+CellSiteInst {
+  cell: "LEDY[3]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOR_17"
+}
+CellSiteInst {
+  cell: "LEDx8[0]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOL_18"
+}
+CellSiteInst {
+  cell: "LEDx8[1]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOL_19"
+}
+CellSiteInst {
+  cell: "LEDx8[2]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOL_17"
+}
+CellSiteInst {
+  cell: "LEDx8[3]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOL_16"
+}
+CellSiteInst {
+  cell: "LEDx8[4]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOL_15"
+}
+CellSiteInst {
+  cell: "LEDx8[5]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOL_14"
+}
+CellSiteInst {
+  cell: "LEDx8[6]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOL_13"
+}
+CellSiteInst {
+  cell: "LEDx8[7]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOL_12"
+}
+CellSiteInst {
+  cell: "clk~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOL_20"
+}

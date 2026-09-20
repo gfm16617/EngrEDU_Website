@@ -1,0 +1,24 @@
+
+Efinix FPGA Placement and Routing.
+Version: 2026.1.132 
+Date: Sat Sep 19 22:18:52 2026
+
+Copyright (C) 2013 - 2026 Efinix, Inc. All rights reserved.
+ 
+Family: Trion 
+Device: T8F81
+Top-level Entity Name: ToggleLED
+Elapsed time for packing: 0 hours 0 minutes 0 seconds
+
+---------- Resource Summary (begin) ----------
+Inputs: 2 / 96 (2.08%)
+Outputs: 4 / 223 (1.79%)
+Clocks: 0 / 16 (0.00%)
+Logic Elements: 3 / 7384 (0.04%)
+	LE: LUTs/Adders: 3 / 7384 (0.04%)
+	LE: Registers: 0 / 5280 (0.00%)
+Memory Blocks: 0 / 24 (0.00%)
+Multipliers: 0 / 8 (0.00%)
+---------- Resource Summary (end) ----------
+
+Elapsed time for placement: 0 hours 0 minutes 0 seconds

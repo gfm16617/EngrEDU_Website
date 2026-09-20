@@ -1,0 +1,1297 @@
+cell {
+  name: "BUTTON[0]"
+  type: "pkg_input"
+}
+cell {
+  name: "BUTTON[0]~GPIO~I"
+  type: "pt_output"
+}
+cell {
+  name: "BUTTON[1]"
+  type: "pkg_input"
+}
+cell {
+  name: "BUTTON[1]~GPIO~I"
+  type: "pt_output"
+}
+cell {
+  name: "LEDY[0]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDY[0]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "LEDY[1]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDY[1]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "LEDY[2]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDY[2]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "LEDY[3]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDY[3]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "LEDx8[0]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDx8[0]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "LEDx8[1]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDx8[1]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "LEDx8[2]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDx8[2]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "LEDx8[3]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDx8[3]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "LEDx8[4]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDx8[4]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "LEDx8[5]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDx8[5]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "LEDx8[6]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDx8[6]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "LEDx8[7]"
+  type: "pkg_output"
+}
+cell {
+  name: "LEDx8[7]~GPIO~O"
+  type: "pt_input"
+}
+cell {
+  name: "clk"
+  type: "pkg_input"
+}
+cell {
+  name: "clk~GPIO~I"
+  type: "pt_output"
+}
+cell {
+  name: "BUTTON[0]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "INPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "BUTTON[1]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "INPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDY[0]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDY[1]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDY[2]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDY[3]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDx8[0]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDx8[1]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDx8[2]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDx8[3]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDx8[4]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDx8[5]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDx8[6]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "LEDx8[7]~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "OUTPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+cell {
+  name: "clk~GPIO"
+  type: "EFX_GPIO_V1"
+  parameters {
+    name: "MODE"
+    enum_value: "INPUT"
+  }
+  parameters {
+    name: "OUT_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "IN_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "OE_REG"
+    enum_value: "BYPASS"
+  }
+  parameters {
+    name: "PULL_OPTION"
+    enum_value: "NONE"
+  }
+  parameters {
+    name: "IS_OUTCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "IS_INCLK_INVERTED"
+    bool_value: false
+  }
+  parameters {
+    name: "CONNECTION_TYPE"
+    enum_value: "NORMAL"
+  }
+  parameters {
+    name: "SCHMITT_TRIGGER"
+    bool_value: false
+  }
+  parameters {
+    name: "DRIVE_STRENGTH"
+    enum_value: "1"
+  }
+  parameters {
+    name: "SLEW_RATE"
+    bool_value: false
+  }
+  parameters {
+    name: "IO_STANDARD"
+    enum_value: "3.3_V_LVTTL_LVCMOS"
+  }
+}
+net {
+  name: "BUTTON[0]"
+  type: PERIPHERY
+  terminal {
+    cell: "BUTTON[0]"
+    port: "inpad"
+  }
+  terminal {
+    cell: "BUTTON[0]~GPIO"
+    port: "IO_inpad"
+  }
+}
+net {
+  name: "BUTTON[0]~GPIO~I"
+  type: PERIPHERY
+  terminal {
+    cell: "BUTTON[0]~GPIO"
+    port: "I"
+  }
+  terminal {
+    cell: "BUTTON[0]~GPIO~I"
+    port: "outpad"
+  }
+}
+net {
+  name: "BUTTON[1]"
+  type: PERIPHERY
+  terminal {
+    cell: "BUTTON[1]"
+    port: "inpad"
+  }
+  terminal {
+    cell: "BUTTON[1]~GPIO"
+    port: "IO_inpad"
+  }
+}
+net {
+  name: "BUTTON[1]~GPIO~I"
+  type: PERIPHERY
+  terminal {
+    cell: "BUTTON[1]~GPIO"
+    port: "I"
+  }
+  terminal {
+    cell: "BUTTON[1]~GPIO~I"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDY[0]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDY[0]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDY[0]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDY[0]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDY[0]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDY[0]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "LEDY[1]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDY[1]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDY[1]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDY[1]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDY[1]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDY[1]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "LEDY[2]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDY[2]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDY[2]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDY[2]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDY[2]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDY[2]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "LEDY[3]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDY[3]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDY[3]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDY[3]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDY[3]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDY[3]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "LEDx8[0]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[0]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDx8[0]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDx8[0]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[0]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDx8[0]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "LEDx8[1]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[1]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDx8[1]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDx8[1]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[1]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDx8[1]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "LEDx8[2]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[2]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDx8[2]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDx8[2]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[2]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDx8[2]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "LEDx8[3]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[3]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDx8[3]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDx8[3]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[3]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDx8[3]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "LEDx8[4]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[4]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDx8[4]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDx8[4]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[4]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDx8[4]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "LEDx8[5]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[5]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDx8[5]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDx8[5]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[5]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDx8[5]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "LEDx8[6]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[6]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDx8[6]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDx8[6]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[6]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDx8[6]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "LEDx8[7]"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[7]~GPIO"
+    port: "IO_outpad"
+  }
+  terminal {
+    cell: "LEDx8[7]"
+    port: "outpad"
+  }
+}
+net {
+  name: "LEDx8[7]~GPIO~O"
+  type: PERIPHERY
+  terminal {
+    cell: "LEDx8[7]~GPIO~O"
+    port: "inpad"
+  }
+  terminal {
+    cell: "LEDx8[7]~GPIO"
+    port: "O"
+  }
+}
+net {
+  name: "clk"
+  type: PERIPHERY
+  terminal {
+    cell: "clk"
+    port: "inpad"
+  }
+  terminal {
+    cell: "clk~GPIO"
+    port: "IO_inpad"
+  }
+}
+net {
+  name: "clk~GPIO~I"
+  type: PERIPHERY
+  terminal {
+    cell: "clk~GPIO"
+    port: "I"
+  }
+  terminal {
+    cell: "clk~GPIO~I"
+    port: "outpad"
+  }
+}
+cell_annotations {
+  string_annotation {
+    name: "PT.MutatedCellOrigName"
+    sparse: false
+    default_value: ""
+    ids: 1
+    ids: 3
+    ids: 5
+    ids: 7
+    ids: 9
+    ids: 11
+    ids: 13
+    ids: 15
+    ids: 17
+    ids: 19
+    ids: 21
+    ids: 23
+    ids: 25
+    ids: 27
+    ids: 29
+    values: "BUTTON[0]"
+    values: "BUTTON[1]"
+    values: "LEDY[0]"
+    values: "LEDY[1]"
+    values: "LEDY[2]"
+    values: "LEDY[3]"
+    values: "LEDx8[0]"
+    values: "LEDx8[1]"
+    values: "LEDx8[2]"
+    values: "LEDx8[3]"
+    values: "LEDx8[4]"
+    values: "LEDx8[5]"
+    values: "LEDx8[6]"
+    values: "LEDx8[7]"
+    values: "clk"
+  }
+}

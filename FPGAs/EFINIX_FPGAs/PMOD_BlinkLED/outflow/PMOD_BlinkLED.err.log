@@ -1,0 +1,40 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:47:44
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:50:41
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] index 0 is out of range [2:1] for 'BUTTON' (VERI-1216) (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\PMOD_BlinkLED\main.v:7)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:51:49
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] index 0 is out of range [2:1] for 'BUTTON' (VERI-1216) (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\PMOD_BlinkLED\main.v:7)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:53:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:56:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:59:51
+///////////////////////////////////
+

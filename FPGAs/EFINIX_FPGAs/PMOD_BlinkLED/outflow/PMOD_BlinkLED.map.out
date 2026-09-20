@@ -1,0 +1,100 @@
+INFO     : Efinix FPGA Synthesis.
+INFO     : Version: 2026.1.132
+INFO     : Compiled: May 29 2026.
+INFO     : 
+INFO     : Copyright (C) 2013 - 2026 Efinix, Inc. All rights reserved.
+
+INFO     : Reading project database "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/PMOD_BlinkLED.xml" [FlowMsg::ProjectDatabaseReading]
+INFO     : Maximum concurrency has been set to 8 [FlowMsg::MaxThreads]
+INFO     : Reading project database "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/PMOD_BlinkLED.xml" [FlowMsg::ProjectDatabaseReading]
+INFO     : ***** Beginning Analysis ... *****
+INFO     : default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" [VHDL-1504]
+INFO     : Restoring all Verilog modules from file 'C:/Efinity/2026.1/sim_models/maplib/perilib_efxlib_parsetree.vdb' [VERI-2484]
+INFO     : Restoring all Verilog modules from file 'C:/Efinity/2026.1/sim_models/maplib/maplib_efxlib_parsetree.vdb' [VERI-2484]
+INFO     : Analyzing Verilog file 'C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\PMOD_BlinkLED\main.v' [VERI-1482]
+INFO     : Analysis took 0.0044678 seconds [FlowMsg::StageDuration]
+INFO     :     Analysis took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Analysis virtual memory usage: begin = 59.768 MB, end = 59.78 MB, delta = 0.012 MB [FlowMsg::VMUsage]
+INFO     :     Analysis peak virtual memory usage = 59.788 MB [FlowMsg::VMUsage::Peak]
+INFO     : Analysis resident set memory usage: begin = 64.1 MB, end = 66.66 MB, delta = 2.56 MB [FlowMsg::RSSUsage]
+INFO     :     Analysis peak resident set memory usage = 66.66 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Analysis ... *****
+INFO     : ***** Beginning Elaboration ... *****
+INFO     : C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\PMOD_BlinkLED\main.v(1): compiling module 'main' [VERI-1018]
+INFO     : C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\PMOD_BlinkLED\main.v(29): compiling module 'counter' [VERI-1018]
+INFO     : C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\PMOD_BlinkLED\main.v(52): compiling module 'shiftRegister_8' [VERI-1018]
+INFO     : Elaboration took 0.0013777 seconds [FlowMsg::StageDuration]
+INFO     :     Elaboration took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Elaboration virtual memory usage: begin = 59.78 MB, end = 59.784 MB, delta = 0.004 MB [FlowMsg::VMUsage]
+INFO     :     Elaboration peak virtual memory usage = 59.792 MB [FlowMsg::VMUsage::Peak]
+INFO     : Elaboration resident set memory usage: begin = 66.704 MB, end = 67.884 MB, delta = 1.18 MB [FlowMsg::RSSUsage]
+INFO     :     Elaboration peak resident set memory usage = 67.884 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Elaboration ... *****
+INFO     : ... Setting Synthesis Option: mode=speed
+INFO     : ***** Beginning Reading Mapping Library ... *****
+INFO     : Reading Mapping Library took 0.0012433 seconds [FlowMsg::StageDuration]
+INFO     :     Reading Mapping Library took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Reading Mapping Library virtual memory usage: begin = 63.376 MB, end = 63.376 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Reading Mapping Library peak virtual memory usage = 63.376 MB [FlowMsg::VMUsage::Peak]
+INFO     : Reading Mapping Library resident set memory usage: begin = 70.16 MB, end = 70.172 MB, delta = 0.012 MB [FlowMsg::RSSUsage]
+INFO     :     Reading Mapping Library peak resident set memory usage = 70.172 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Reading Mapping Library ... *****
+INFO     : ... Pre-synthesis checks begin
+INFO     : ... Pre-synthesis checks end (Real time : 0s)
+INFO     : ... NameSpace init begin
+INFO     : ... NameSpace init end (Real time : 0s)
+INFO     : ... Mapping design "main"
+INFO     : ... Hierarchical pre-synthesis "counter" begin
+INFO     : ... Hierarchical pre-synthesis "counter" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "shiftRegister_8" begin
+INFO     : ... Hierarchical pre-synthesis "shiftRegister_8" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "main" begin
+INFO     : ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+INFO     : ... Flat optimizations begin
+INFO     : ... Flat optimizations end (Real time : 0s)
+INFO     : ... Flat synthesis begin
+INFO     : ... Flat synthesis end (Real time : 0s)
+INFO     : ... Flat optimizations begin
+INFO     : ... Flat optimizations end (Real time : 0s)
+INFO     : ... Check and break combinational loops begin
+INFO     : ... Check and break combinational loops end (Real time : 0s)
+INFO     : ... Sequential Optimization begin
+INFO     : ... Clock Network 'clk' with 55 loads will be considered for sequential optimization.
+INFO     : ... Sequential Optimization deduced 12 equivalent points.
+INFO     : ... Sequential Optimization end (Real time : 0s)
+INFO     : ... Setup for logic synthesis begin
+INFO     : ... Setup for logic synthesis end (Real time : 0s)
+INFO     : ... LUT mapping begin
+INFO     : ... LS, strategy: 3, nd: 14, ed: 54, lv: 3, pw: 101.42
+INFO     : ... LUT mapping end (Real time : 0s)
+INFO     : ... Post-synthesis Verific netlist creation begin
+INFO     : ... Post-synthesis Verific netlist creation end (Real time : 0s)
+INFO     : ... Postmap Retiming Optimization begin
+INFO     : ... Using advanced retiming technique.
+INFO     : ... Clock Network 'clk~clk' with 50 loads will be considered for retiming optimization.
+INFO     : ... Performed 1 retime moves.
+INFO     : ... Postmap Retiming Optimization end (Real time : 0s)
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+INFO     : VDB Netlist Checker took 0.0002531 seconds [FlowMsg::StageDuration]
+INFO     :     VDB Netlist Checker took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : VDB Netlist Checker virtual memory usage: begin = 59.692 MB, end = 59.692 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     VDB Netlist Checker peak virtual memory usage = 103.276 MB [FlowMsg::VMUsage::Peak]
+INFO     : VDB Netlist Checker resident set memory usage: begin = 75.644 MB, end = 75.684 MB, delta = 0.04 MB [FlowMsg::RSSUsage]
+INFO     :     VDB Netlist Checker peak resident set memory usage = 109.944 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Resource Summary 
+INFO     : ======================================= 
+INFO     : EFX_ADD                 : 	44
+INFO     : EFX_LUT4                : 	17
+INFO     : EFX_FF                  : 	55
+INFO     : EFX_GBUFCE              : 	1
+INFO     : ======================================= 
+INFO     : ... Post-Map Verilog Writer begin
+INFO     : Writing netlist 'main' to Verilog file 'C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.map.v' [VDB-1030]
+INFO     : ... Post-Map Verilog Writer end (Real time : 0s)
+INFO     : The entire flow of EFX_MAP took 0.7994426 seconds [FlowMsg::StageDuration]
+INFO     :     The entire flow of EFX_MAP took 0.59375 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : The entire flow of EFX_MAP virtual memory usage: begin = 19.22 MB, end = 63.988 MB, delta = 44.768 MB [FlowMsg::VMUsage]
+INFO     :     The entire flow of EFX_MAP peak virtual memory usage = 103.276 MB [FlowMsg::VMUsage::Peak]
+INFO     : The entire flow of EFX_MAP resident set memory usage: begin = 19.784 MB, end = 77.14 MB, delta = 57.356 MB [FlowMsg::RSSUsage]
+INFO     :     The entire flow of EFX_MAP peak resident set memory usage = 109.944 MB [FlowMsg::RSSUsage::Peak]

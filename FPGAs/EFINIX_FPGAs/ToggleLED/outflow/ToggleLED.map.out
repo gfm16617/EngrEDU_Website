@@ -1,0 +1,96 @@
+INFO     : Efinix FPGA Synthesis.
+INFO     : Version: 2026.1.132
+INFO     : Compiled: May 29 2026.
+INFO     : 
+INFO     : Copyright (C) 2013 - 2026 Efinix, Inc. All rights reserved.
+
+INFO     : Reading project database "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\ToggleLED.xml" [FlowMsg::ProjectDatabaseReading]
+INFO     : Maximum concurrency has been set to 8 [FlowMsg::MaxThreads]
+INFO     : Reading project database "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\ToggleLED.xml" [FlowMsg::ProjectDatabaseReading]
+INFO     : ***** Beginning Analysis ... *****
+INFO     : default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" [VHDL-1504]
+INFO     : Restoring all Verilog modules from file 'C:/Efinity/2026.1/sim_models/maplib/perilib_efxlib_parsetree.vdb' [VERI-2484]
+INFO     : Restoring all Verilog modules from file 'C:/Efinity/2026.1/sim_models/maplib/maplib_efxlib_parsetree.vdb' [VERI-2484]
+INFO     : Analyzing Verilog file 'C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v' [VERI-1482]
+INFO     : Analysis took 0.0048942 seconds [FlowMsg::StageDuration]
+INFO     :     Analysis took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Analysis virtual memory usage: begin = 59.76 MB, end = 59.776 MB, delta = 0.016 MB [FlowMsg::VMUsage]
+INFO     :     Analysis peak virtual memory usage = 59.784 MB [FlowMsg::VMUsage::Peak]
+INFO     : Analysis resident set memory usage: begin = 64.084 MB, end = 66.24 MB, delta = 2.156 MB [FlowMsg::RSSUsage]
+INFO     :     Analysis peak resident set memory usage = 66.24 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Analysis ... *****
+INFO     : ***** Beginning Elaboration ... *****
+INFO     : C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v(1): compiling module 'main' [VERI-1018]
+INFO     : Elaboration took 0.0003934 seconds [FlowMsg::StageDuration]
+INFO     :     Elaboration took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Elaboration virtual memory usage: begin = 59.776 MB, end = 59.776 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Elaboration peak virtual memory usage = 59.784 MB [FlowMsg::VMUsage::Peak]
+INFO     : Elaboration resident set memory usage: begin = 66.284 MB, end = 67.02 MB, delta = 0.736 MB [FlowMsg::RSSUsage]
+INFO     :     Elaboration peak resident set memory usage = 67.02 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Elaboration ... *****
+INFO     : ... Setting Synthesis Option: mode=speed
+INFO     : ***** Beginning Reading Mapping Library ... *****
+INFO     : Reading Mapping Library took 0.0011494 seconds [FlowMsg::StageDuration]
+INFO     :     Reading Mapping Library took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Reading Mapping Library virtual memory usage: begin = 63.368 MB, end = 63.368 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Reading Mapping Library peak virtual memory usage = 63.368 MB [FlowMsg::VMUsage::Peak]
+INFO     : Reading Mapping Library resident set memory usage: begin = 69.204 MB, end = 69.24 MB, delta = 0.036 MB [FlowMsg::RSSUsage]
+INFO     :     Reading Mapping Library peak resident set memory usage = 69.24 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Reading Mapping Library ... *****
+INFO     : ... Pre-synthesis checks begin
+WARNING  : The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven. [EFX-0256]
+WARNING  : The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven. [EFX-0256]
+WARNING  : Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v:4) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v:4) [EFX-0201]
+INFO     : ... Pre-synthesis checks end (Real time : 0s)
+INFO     : ... NameSpace init begin
+INFO     : ... NameSpace init end (Real time : 0s)
+INFO     : ... Mapping design "main"
+INFO     : ... Hierarchical pre-synthesis "main" begin
+INFO     : ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+INFO     : ... Flat optimizations begin
+INFO     : ... Flat optimizations end (Real time : 0s)
+INFO     : ... Flat synthesis begin
+INFO     : ... Flat synthesis end (Real time : 0s)
+INFO     : ... Flat optimizations begin
+INFO     : ... Flat optimizations end (Real time : 0s)
+INFO     : ... Check and break combinational loops begin
+INFO     : ... Check and break combinational loops end (Real time : 0s)
+INFO     : ... Sequential Optimization begin
+INFO     : ... Sequential Optimization deduced 0 equivalent points.
+INFO     : ... Sequential Optimization end (Real time : 0s)
+INFO     : ... Setup for logic synthesis begin
+INFO     : ... Setup for logic synthesis end (Real time : 0s)
+INFO     : ... LUT mapping begin
+INFO     : ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 2.00
+INFO     : ... LUT mapping end (Real time : 0s)
+INFO     : ... Post-synthesis Verific netlist creation begin
+INFO     : ... Post-synthesis Verific netlist creation end (Real time : 0s)
+INFO     : ... Postmap Retiming Optimization begin
+INFO     : ... Using advanced retiming technique.
+INFO     : ... Performed 0 retime moves.
+INFO     : ... Postmap Retiming Optimization end (Real time : 0s)
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+WARNING  : C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v(2): Input/inout port clk is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : Net vcc is dangling. [VDB-8009]
+WARNING  : Found 2 warnings in the post-synthesis netlist.
+INFO     : VDB Netlist Checker took 0.0002958 seconds [FlowMsg::StageDuration]
+INFO     :     VDB Netlist Checker took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : VDB Netlist Checker virtual memory usage: begin = 57.252 MB, end = 57.432 MB, delta = 0.18 MB [FlowMsg::VMUsage]
+INFO     :     VDB Netlist Checker peak virtual memory usage = 82.792 MB [FlowMsg::VMUsage::Peak]
+INFO     : VDB Netlist Checker resident set memory usage: begin = 69.504 MB, end = 69.74 MB, delta = 0.236 MB [FlowMsg::RSSUsage]
+INFO     :     VDB Netlist Checker peak resident set memory usage = 92.412 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Resource Summary 
+INFO     : ======================================= 
+INFO     : EFX_LUT4                : 	2
+INFO     : ======================================= 
+INFO     : ... Post-Map Verilog Writer begin
+INFO     : Writing netlist 'main' to Verilog file 'C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.map.v' [VDB-1030]
+INFO     : ... Post-Map Verilog Writer end (Real time : 0s)
+INFO     : The entire flow of EFX_MAP took 0.3395696 seconds [FlowMsg::StageDuration]
+INFO     :     The entire flow of EFX_MAP took 0.265625 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : The entire flow of EFX_MAP virtual memory usage: begin = 19.212 MB, end = 61.032 MB, delta = 41.82 MB [FlowMsg::VMUsage]
+INFO     :     The entire flow of EFX_MAP peak virtual memory usage = 82.792 MB [FlowMsg::VMUsage::Peak]
+INFO     : The entire flow of EFX_MAP resident set memory usage: begin = 19.768 MB, end = 70.716 MB, delta = 50.948 MB [FlowMsg::RSSUsage]
+INFO     :     The entire flow of EFX_MAP peak resident set memory usage = 92.412 MB [FlowMsg::RSSUsage::Peak]

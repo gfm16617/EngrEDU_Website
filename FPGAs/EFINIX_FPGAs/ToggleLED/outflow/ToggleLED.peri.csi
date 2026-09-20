@@ -1,0 +1,60 @@
+CellSiteInst {
+  cell: "BUTTON[0]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOR_02_RESERVED_OUT"
+}
+CellSiteInst {
+  cell: "BUTTON[1]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOR_15_CBUS0"
+}
+CellSiteInst {
+  cell: "LEDY[0]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOL_21_NSTATUS"
+}
+CellSiteInst {
+  cell: "LEDY[1]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOR_37_TEST_N"
+}
+CellSiteInst {
+  cell: "LEDY[2]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOR_16_CTRL7_CBUS1"
+}
+CellSiteInst {
+  cell: "LEDY[3]"
+  block_and_site_inst: "PKG_PIN/PKG_PIN_INOUT"
+  block_inst: "GPIOR_17_CTRL6_CBUS2"
+}
+CellSiteInst {
+  cell: "BUTTON[0]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOR_02"
+}
+CellSiteInst {
+  cell: "BUTTON[1]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOR_15"
+}
+CellSiteInst {
+  cell: "LEDY[0]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOL_21"
+}
+CellSiteInst {
+  cell: "LEDY[1]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOR_37"
+}
+CellSiteInst {
+  cell: "LEDY[2]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOR_16"
+}
+CellSiteInst {
+  cell: "LEDY[3]~GPIO"
+  block_and_site_inst: "T8_GPIO/T8_GPIO_SLOT0"
+  block_inst: "GPIOR_17"
+}

@@ -1,0 +1,51 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:18:48
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 2.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v:2)
+[EFX-0011 VERI-WARNING] Net vcc is dangling. (VDB-8009) 
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] EFX_LUT4                : 	2
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)

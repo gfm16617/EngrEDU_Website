@@ -1,0 +1,14 @@
+
+# Efinity Interface Configuration
+# Version: 2026.1.132
+# Date: 2026-09-19 22:18
+
+# Copyright (C) 2013 - 2026 Efinix Inc. All rights reserved.
+
+# [required | optional] (input|output|clkout), x, y, z, __bypass__|[~|!]<clock>, [[~|!]<pin_name>] | __vcc__ | __gnd__
+input, 78, 145, 1, __bypass__, BUTTON[0]
+input, 78, 102, 1, __bypass__, BUTTON[1]
+output, 0, 105, 0, __bypass__, LEDY[0]
+output, 78, 12, 0, __bypass__, LEDY[1]
+output, 78, 100, 0, __bypass__, LEDY[2]
+output, 78, 97, 0, __bypass__, LEDY[3]

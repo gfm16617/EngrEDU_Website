@@ -1,0 +1,188 @@
+           
+           Efinix FPGA Placement and Routing.
+           Version: 2026.1.132 
+           Compiled: May 29 2026.
+           
+           Copyright (C) 2013 - 2026 Efinix, Inc. All rights reserved.
+
+           
+           The Tool Is Based on VPR of University of Toronto,
+           a free open source code under MIT license.
+           
+           
+INFO     : Running Placement and Routing for Family "Trion", Device "T8F81" ...
+           
+           ***** Beginning stage netlist pre-processing ... *****
+INFO     : Successfully read in VDB netlist file C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.vdb [DBMsg::VdbFileRead]
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+INFO     : VDB Netlist Checker took 0.0008251 seconds [FlowMsg::StageDuration]
+INFO     :     VDB Netlist Checker took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : VDB Netlist Checker virtual memory usage: begin = 99.572 MB, end = 99.636 MB, delta = 0.064 MB [FlowMsg::VMUsage]
+INFO     :     VDB Netlist Checker peak virtual memory usage = 99.644 MB [FlowMsg::VMUsage::Peak]
+INFO     : VDB Netlist Checker resident set memory usage: begin = 106.424 MB, end = 106.816 MB, delta = 0.392 MB [FlowMsg::RSSUsage]
+INFO     :     VDB Netlist Checker peak resident set memory usage = 106.816 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Reading core interface constraints file "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Found 0 constant generator nets [DBMsg::NetlistConstGeneratorCount]
+INFO     : Pass 0: Swept away 0 nets with no fanout [DBMsg::NetlistNetsSweptThisPass]
+INFO     : Pass 0: Swept away 0 blocks with no fanout [DBMsg::NetlistBlocksSweptThisPass]
+INFO     : Swept away 0 nets and 0 blocks in total [DBMsg::NetlistTotalSwept]
+INFO     : Removed 0 LUT buffers [DBMsg::NetlistRemovedLUTBuffers]
+INFO     : Successfully read in VDB netlist file C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.vdb [DBMsg::VdbFileRead]
+INFO     : Netlist pre-processing took 0.0032392 seconds [FlowMsg::StageDuration]
+INFO     :     Netlist pre-processing took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Netlist pre-processing virtual memory usage: begin = 99.572 MB, end = 99.78 MB, delta = 0.208 MB [FlowMsg::VMUsage]
+INFO     :     Netlist pre-processing peak virtual memory usage = 99.788 MB [FlowMsg::VMUsage::Peak]
+INFO     : Netlist pre-processing resident set memory usage: begin = 105.96 MB, end = 107.492 MB, delta = 1.532 MB [FlowMsg::RSSUsage]
+INFO     :     Netlist pre-processing peak resident set memory usage = 107.492 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage netlist pre-processing *****
+           
+           ***** Beginning stage pre-packing ... *****
+           ***** Ending stage pre-packing *****
+           
+           ***** Beginning stage packing ... *****
+INFO     : Generate proto netlist for file "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/work_pnr\PMOD_BlinkLED.net_proto" took 0.001 seconds
+INFO     : Creating IO constraints file 'C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/work_pnr\PMOD_BlinkLED.io_place'
+INFO     : Packing took 0.0018695 seconds [FlowMsg::StageDuration]
+INFO     :     Packing took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Packing virtual memory usage: begin = 99.78 MB, end = 99.78 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Packing peak virtual memory usage = 99.788 MB [FlowMsg::VMUsage::Peak]
+INFO     : Packing resident set memory usage: begin = 108.112 MB, end = 108.716 MB, delta = 0.604 MB [FlowMsg::RSSUsage]
+INFO     :     Packing peak resident set memory usage = 108.716 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage packing *****
+           
+INFO     : Read proto netlist file C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/work_pnr\PMOD_BlinkLED.net_proto
+INFO     : Read proto netlist for file "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/work_pnr\PMOD_BlinkLED.net_proto" took 0.001 seconds
+INFO     : Setup net and block data structure took 0.001 seconds
+INFO     : Reading core interface constraints file "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+           ***** Beginning stage packed netlist loading ... *****
+INFO     : Read proto netlist file C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/work_pnr\PMOD_BlinkLED.net_proto
+INFO     : Read proto netlist for file "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/work_pnr\PMOD_BlinkLED.net_proto" took 0 seconds
+INFO     : Setup net and block data structure took 0.001 seconds
+INFO     : Packed netlist loading took 0.0014339 seconds [FlowMsg::StageDuration]
+INFO     :     Packed netlist loading took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Packed netlist loading virtual memory usage: begin = 100.116 MB, end = 100.116 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Packed netlist loading peak virtual memory usage = 100.124 MB [FlowMsg::VMUsage::Peak]
+INFO     : Packed netlist loading resident set memory usage: begin = 111.552 MB, end = 111.576 MB, delta = 0.024 MB [FlowMsg::RSSUsage]
+INFO     :     Packed netlist loading peak resident set memory usage = 111.576 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage packed netlist loading *****
+           
+           ***** Beginning stage pre-placement ... *****
+           
+           ***** Ending stage pre-placement *****
+           
+INFO     : No SDC file found.  Using default timing constraint of 1 ns.
+INFO     : NOTE:  Use --sdc_file <SDC_FILE> to override this behavior.
+INFO     : Creating clock 'clk' with 1 sources
+           ***** Beginning stage initial placement ... *****
+INFO     : Reading core interface constraints file "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Writing IO placement constraints to "C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow\PMOD_BlinkLED.interface.io" [DBMsg::IOPlacementConstraintsFileWriting]
+INFO     : Reading placement constraints from 'C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow\PMOD_BlinkLED.interface.io'.
+INFO     : Reading placement constraints from 'C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/work_pnr\PMOD_BlinkLED.io_place'.
+WARNING  : Clock source clk does not use a dedicated clock pad, so extra clock insertion delay is added
+           ***** Ending stage initial placement *****
+           
+           ***** Beginning stage placement ... *****
+INFO     : Chip::LoadDelayLookupTable
+INFO     : Starting Global Placer with 8 threads ...
+            ----------     -------  --------------     -------
+             Iteration       WHPWL Worst Slack (ps) Convergence
+            ----------     -------  --------------     -------
+INFO     :           1         630           -8876        76.8%
+INFO     :           2         645           -8876        76.8%
+INFO     :           3         645           -8876        76.8%
+INFO     :           4         645           -8876        76.8%
+INFO     :           5         652           -8876        76.8%
+INFO     :           6         634           -8876        76.9%
+INFO     :           7         625           -8876        78.4%
+INFO     :           8         603           -8876        82.3%
+INFO     :           9         578           -8876        89.9%
+INFO     :          10         609          -11745        89.9%
+INFO     :          11         601           -9254        89.9%
+INFO     :          12         591          -10627        89.9%
+INFO     :          13         590          -10627        89.9%
+INFO     :          14         604          -10227        89.9%
+INFO     :          15         601          -10227        91.3%
+INFO     :          16         600          -10172        93.7%
+INFO     :          17         593          -10555        95.2%
+INFO     :          18         590          -10659        95.2%
+INFO     :          19         589          -10419        97.5%
+INFO     :          20         589          -10939       100.0%
+INFO     :          21         589          -10797       100.0%
+INFO     :          22         589          -10797       100.0%
+INFO     :          23         589          -10797       100.0%
+INFO     :          24         589          -10797       100.0%
+INFO     : GP: best_placement: wpd: 10047.5
+INFO     : Starting Annealer
+            ----------     -------  --------------     -------
+             Iteration       WHPWL  Delay Max (ps)     R Limit
+            ----------     -------  --------------     -------
+INFO     :           0          47           11657        30.0
+INFO     :           1          58           10997        30.0
+INFO     :           2          48           11419        30.0
+INFO     :           3          44            9816        30.0
+INFO     :           4          47            9816        30.0
+INFO     :           5          43            9559        30.0
+INFO     :           6          42            9816        30.0
+INFO     :           7          41            9880        30.0
+INFO     :           8          41            9567        30.0
+INFO     :           9          39           10002        30.0
+INFO     :          10          37            9755        30.0
+INFO     :          11          37            9842        30.0
+INFO     :          12          36            9520        30.0
+INFO     :          13          36            9567        30.0
+INFO     :          14          37           10440        30.0
+INFO     :          15          43            9548        30.0
+INFO     :          16          41            9520        30.0
+INFO     :          17          39           10222        30.0
+INFO     :          18          40            9707        30.0
+INFO     :          19          37            9707        30.0
+INFO     :          20          40           10424        30.0
+INFO     :          21          50            9950        30.0
+INFO     :          22          48            9950        30.0
+INFO     :          23          48            9950        30.0
+INFO     :          24          47            9950        30.0
+INFO     :          25          48            9715        30.0
+INFO     :          26          46            9763        30.0
+INFO     :          27          48            9706        29.8
+INFO     :          28          52            9706        30.0
+INFO     :          29          42           10960        30.0
+INFO     :          30          39            9684        30.0
+INFO     :          31          36            9700        29.9
+INFO     :          32          41            9935        30.0
+INFO     :          33          46            9567        30.0
+INFO     :          34          37            9683        30.0
+INFO     :          35          41            9567        30.0
+INFO     :          36          38            9567        29.8
+INFO     :          37          37           10872        29.8
+INFO     :          38          37            9842        29.9
+INFO     :          39          35            9842        30.0
+INFO     :          40          36            9683        30.0
+INFO     :          41          47            9818        30.0
+INFO     :          42          45            9681        30.0
+INFO     :          43          45            9731        29.9
+INFO     :          44          46            9755        30.0
+INFO     :          45          49            9832        29.2
+INFO     :          46          45            9731        26.1
+INFO     :          47          42            9899        23.4
+INFO     : DP: best_placement: wpd: 9043.17
+INFO     : Placement successful: 73 cells are placed
+INFO     : Peak congestion smeared over 4x4 of the chip is 0.091442 at 5,80
+INFO     : Peak congestion smeared over 1/16 of the chip is 0.091442 at 5,80
+INFO     : Peak congestion smeared over 1/4 of the chip is 0.0299716 at 0,79
+INFO     : Congestion-weighted HPWL per net: 4.52543
+INFO     : Reading placement constraints from 'C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.qplace'.
+INFO     : Finished Realigning Types (1 blocks needed type change)
+INFO     : Completed placement consistency check successfully.
+INFO     : Successfully created FPGA place file 'C:/Users/gfm16/OneDrive/Desktop/EFINIX_FPGAs/PMOD_BlinkLED/outflow/PMOD_BlinkLED.place'
+INFO     : Placement took 0.4740175 seconds [FlowMsg::StageDuration]
+INFO     :     Placement took 0.578125 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Placement virtual memory usage: begin = 100.116 MB, end = 97.168 MB, delta = -2.948 MB [FlowMsg::VMUsage]
+INFO     :     Placement peak virtual memory usage = 100.172 MB [FlowMsg::VMUsage::Peak]
+INFO     : Placement resident set memory usage: begin = 112.976 MB, end = 111.46 MB, delta = -1.516 MB [FlowMsg::RSSUsage]
+INFO     :     Placement peak resident set memory usage = 116.348 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage placement *****
+           

@@ -1,0 +1,37 @@
+
+Efinity Interface Designer Timing Report
+Version: 2026.1.132
+Date: 2026-09-19 22:59
+
+Copyright (C) 2013 - 2026 Efinix Inc. All rights reserved.
+
+Device: T8F81
+Project: PMOD_BlinkLED
+Timing Model: C2 (final)
+
+---------- 1. GPIO Timing Report (begin) ----------
+
+Non-registered GPIO Configuration:
+===================================
+
++---------------+-----------+-----------+----------+----------+
+| Instance Name |  Pin Name | Parameter | Max (ns) | Min (ns) |
++---------------+-----------+-----------+----------+----------+
+|   BUTTON[0]   | BUTTON[0] |  GPIO_IN  |  1.954   |  0.698   |
+|   BUTTON[1]   | BUTTON[1] |  GPIO_IN  |  1.954   |  0.698   |
+|      clk      |    clk    |  GPIO_IN  |  1.954   |  0.698   |
+|    LEDx8[0]   |  LEDx8[0] |  GPIO_OUT |  5.361   |  1.915   |
+|    LEDx8[1]   |  LEDx8[1] |  GPIO_OUT |  5.361   |  1.915   |
+|    LEDx8[2]   |  LEDx8[2] |  GPIO_OUT |  5.361   |  1.915   |
+|    LEDx8[3]   |  LEDx8[3] |  GPIO_OUT |  5.361   |  1.915   |
+|    LEDx8[4]   |  LEDx8[4] |  GPIO_OUT |  5.361   |  1.915   |
+|    LEDx8[5]   |  LEDx8[5] |  GPIO_OUT |  5.361   |  1.915   |
+|    LEDx8[6]   |  LEDx8[6] |  GPIO_OUT |  5.361   |  1.915   |
+|    LEDx8[7]   |  LEDx8[7] |  GPIO_OUT |  5.361   |  1.915   |
+|    LEDY[0]    |  LEDY[0]  |  GPIO_OUT |  5.361   |  1.915   |
+|    LEDY[1]    |  LEDY[1]  |  GPIO_OUT |  5.361   |  1.915   |
+|    LEDY[2]    |  LEDY[2]  |  GPIO_OUT |  5.361   |  1.915   |
+|    LEDY[3]    |  LEDY[3]  |  GPIO_OUT |  5.361   |  1.915   |
++---------------+-----------+-----------+----------+----------+
+
+---------- GPIO Timing Report (end) ----------

@@ -1,0 +1,13 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:18:48
+///////////////////////////////////
+
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v:4)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v:2)
+[EFX-0011 VERI-WARNING] Net vcc is dangling. (VDB-8009) 
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 

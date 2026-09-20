@@ -1,0 +1,44 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:47:44
+///////////////////////////////////
+
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\PMOD_BlinkLED\main.v:2)
+[EFX-0011 VERI-WARNING] Net gnd is dangling. (VDB-8009) 
+[EFX-0011 VERI-WARNING] Net vcc is dangling. (VDB-8009) 
+[EFX-0011 VERI-WARNING] Found 3 warnings in the post-synthesis netlist. 
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:50:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:51:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:53:25
+///////////////////////////////////
+
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\PMOD_BlinkLED\main.v:2)
+[EFX-0011 VERI-WARNING] Net gnd is dangling. (VDB-8009) 
+[EFX-0011 VERI-WARNING] Net vcc is dangling. (VDB-8009) 
+[EFX-0011 VERI-WARNING] Found 3 warnings in the post-synthesis netlist. 
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:56:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2026 22:59:51
+///////////////////////////////////
+

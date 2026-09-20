@@ -1,0 +1,20 @@
+INFO     : Efinix FPGA Bitstream Generator.
+INFO     : Version: 2026.1.132 
+INFO     : Copyright (C) 2013 - 2026 Efinix, Inc. All rights reserved.
+INFO     : Compiled: May 29 2026.
+INFO     : Using source file "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/work_pnr/ToggleLED.lbf"
+INFO     : Generating HEX programming file for device "T8F81", family "Trion"
+INFO     : Using periphery source file "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.lpf"
+INFO     : Generating bit file: "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.bit"
+INFO     : HEX Generation Options Summary:
+INFO     : 	Listing options specified to bitstream generation:
+INFO     : 	spi_low_power_mode                       = on
+INFO     : 	oscillator_clock_divider                 = DIV8
+INFO     : 	io_weak_pullup                           = on
+INFO     : Finished generating "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.hex"
+INFO     : Efinix Bitstream Generator took 0.3233577 seconds [FlowMsg::StageDuration]
+INFO     :     Efinix Bitstream Generator took 0.21875 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Efinix Bitstream Generator virtual memory usage: begin = 2.804 MB, end = 11.452 MB, delta = 8.648 MB [FlowMsg::VMUsage]
+INFO     :     Efinix Bitstream Generator peak virtual memory usage = 43.732 MB [FlowMsg::VMUsage::Peak]
+INFO     : Efinix Bitstream Generator resident set memory usage: begin = 9.552 MB, end = 21.392 MB, delta = 11.84 MB [FlowMsg::RSSUsage]
+INFO     :     Efinix Bitstream Generator peak resident set memory usage = 50.612 MB [FlowMsg::RSSUsage::Peak]

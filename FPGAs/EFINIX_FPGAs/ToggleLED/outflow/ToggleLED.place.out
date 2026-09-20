@@ -1,0 +1,187 @@
+           
+           Efinix FPGA Placement and Routing.
+           Version: 2026.1.132 
+           Compiled: May 29 2026.
+           
+           Copyright (C) 2013 - 2026 Efinix, Inc. All rights reserved.
+
+           
+           The Tool Is Based on VPR of University of Toronto,
+           a free open source code under MIT license.
+           
+           
+INFO     : Running Placement and Routing for Family "Trion", Device "T8F81" ...
+           
+           ***** Beginning stage netlist pre-processing ... *****
+INFO     : Successfully read in VDB netlist file C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.vdb [DBMsg::VdbFileRead]
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+WARNING  : Net vcc is dangling. [VDB-8009]
+WARNING  : C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED\main.v(2): Input/inout port clk is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : Found 2 warnings in the post-synthesis netlist.
+INFO     : VDB Netlist Checker took 0.0008921 seconds [FlowMsg::StageDuration]
+INFO     :     VDB Netlist Checker took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : VDB Netlist Checker virtual memory usage: begin = 99.584 MB, end = 99.644 MB, delta = 0.06 MB [FlowMsg::VMUsage]
+INFO     :     VDB Netlist Checker peak virtual memory usage = 99.652 MB [FlowMsg::VMUsage::Peak]
+INFO     : VDB Netlist Checker resident set memory usage: begin = 106.416 MB, end = 106.932 MB, delta = 0.516 MB [FlowMsg::RSSUsage]
+INFO     :     VDB Netlist Checker peak resident set memory usage = 106.932 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Reading core interface constraints file "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Found 0 constant generator nets [DBMsg::NetlistConstGeneratorCount]
+INFO     : Pass 0: Swept away 1 nets with no fanout [DBMsg::NetlistNetsSweptThisPass]
+WARNING  : logical_block 0 #clk has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block VCC #7 has no fanout or fanin [DBMsg::NetlistLogicalBlockNoFanoutOrFanin]
+INFO     : Removing block [DBMsg::NetlistRemovingBlock]
+INFO     : Pass 0: Swept away 2 blocks with no fanout [DBMsg::NetlistBlocksSweptThisPass]
+INFO     : Pass 1: Swept away 0 nets with no fanout [DBMsg::NetlistNetsSweptThisPass]
+INFO     : Pass 1: Swept away 0 blocks with no fanout [DBMsg::NetlistBlocksSweptThisPass]
+INFO     : Swept away 1 nets and 2 blocks in total [DBMsg::NetlistTotalSwept]
+INFO     : Removed 0 LUT buffers [DBMsg::NetlistRemovedLUTBuffers]
+INFO     : Sweept away 2 nodes [DBMsg::NetlistSweptNodes]
+INFO     : Successfully read in VDB netlist file C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.vdb [DBMsg::VdbFileRead]
+INFO     : Netlist pre-processing took 0.0024734 seconds [FlowMsg::StageDuration]
+INFO     :     Netlist pre-processing took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Netlist pre-processing virtual memory usage: begin = 99.584 MB, end = 99.784 MB, delta = 0.2 MB [FlowMsg::VMUsage]
+INFO     :     Netlist pre-processing peak virtual memory usage = 99.792 MB [FlowMsg::VMUsage::Peak]
+INFO     : Netlist pre-processing resident set memory usage: begin = 105.956 MB, end = 107.524 MB, delta = 1.568 MB [FlowMsg::RSSUsage]
+INFO     :     Netlist pre-processing peak resident set memory usage = 107.524 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage netlist pre-processing *****
+           
+           ***** Beginning stage pre-packing ... *****
+           ***** Ending stage pre-packing *****
+           
+           ***** Beginning stage packing ... *****
+INFO     : Generate proto netlist for file "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/work_pnr\ToggleLED.net_proto" took 0.001 seconds
+INFO     : Creating IO constraints file 'C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/work_pnr\ToggleLED.io_place'
+INFO     : Packing took 0.0011886 seconds [FlowMsg::StageDuration]
+INFO     :     Packing took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Packing virtual memory usage: begin = 99.788 MB, end = 99.788 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Packing peak virtual memory usage = 99.796 MB [FlowMsg::VMUsage::Peak]
+INFO     : Packing resident set memory usage: begin = 108.156 MB, end = 108.724 MB, delta = 0.568 MB [FlowMsg::RSSUsage]
+INFO     :     Packing peak resident set memory usage = 108.724 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage packing *****
+           
+INFO     : Read proto netlist file C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/work_pnr\ToggleLED.net_proto
+INFO     : Read proto netlist for file "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/work_pnr\ToggleLED.net_proto" took 0.001 seconds
+INFO     : Setup net and block data structure took 0 seconds
+WARNING  : Found 2 warnings in the post-synthesis netlist.
+INFO     : Reading core interface constraints file "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+           ***** Beginning stage packed netlist loading ... *****
+INFO     : Read proto netlist file C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/work_pnr\ToggleLED.net_proto
+INFO     : Read proto netlist for file "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/work_pnr\ToggleLED.net_proto" took 0 seconds
+INFO     : Setup net and block data structure took 0 seconds
+INFO     : Packed netlist loading took 0.0007777 seconds [FlowMsg::StageDuration]
+INFO     :     Packed netlist loading took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Packed netlist loading virtual memory usage: begin = 100.096 MB, end = 100.096 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Packed netlist loading peak virtual memory usage = 100.104 MB [FlowMsg::VMUsage::Peak]
+INFO     : Packed netlist loading resident set memory usage: begin = 111.528 MB, end = 111.548 MB, delta = 0.02 MB [FlowMsg::RSSUsage]
+INFO     :     Packed netlist loading peak resident set memory usage = 111.548 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage packed netlist loading *****
+           
+           ***** Beginning stage pre-placement ... *****
+           
+           ***** Ending stage pre-placement *****
+           
+INFO     : No SDC file found.  Using default timing constraint of 1 ns.
+INFO     : NOTE:  Use --sdc_file <SDC_FILE> to override this behavior.
+           ***** Beginning stage initial placement ... *****
+INFO     : Reading core interface constraints file "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Writing IO placement constraints to "C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow\ToggleLED.interface.io" [DBMsg::IOPlacementConstraintsFileWriting]
+INFO     : Reading placement constraints from 'C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow\ToggleLED.interface.io'.
+INFO     : Reading placement constraints from 'C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/work_pnr\ToggleLED.io_place'.
+           ***** Ending stage initial placement *****
+           
+           ***** Beginning stage placement ... *****
+INFO     : Chip::LoadDelayLookupTable
+INFO     : Starting Global Placer with 8 threads ...
+            ----------     -------  --------------     -------
+             Iteration       WHPWL Worst Slack (ps) Convergence
+            ----------     -------  --------------     -------
+INFO     :           1          48      1073741822        95.6%
+INFO     :           2          47      1073741822        97.0%
+INFO     :           3          47      1073741822        97.0%
+INFO     :           4          47      1073741822        97.0%
+INFO     :           5          47      1073741822        97.0%
+INFO     :           6          47      1073741822        97.0%
+INFO     :           7          47      1073741822        97.0%
+INFO     :           8          47      1073741822        97.0%
+INFO     :           9          47      1073741822        97.0%
+INFO     :          10          47      1073741822        97.0%
+INFO     :          11          47      1073741822        97.0%
+INFO     :          12          47      1073741822        98.5%
+INFO     :          13          47      1073741822       100.0%
+INFO     :          14          47      1073741822       100.0%
+INFO     : GP: best_placement: wpd: -1
+INFO     : Starting Annealer
+            ----------     -------  --------------     -------
+             Iteration       WHPWL  Delay Max (ps)     R Limit
+            ----------     -------  --------------     -------
+INFO     :           0           0              NA        30.0
+INFO     :           1           0              NA        30.0
+INFO     :           2           0              NA        30.0
+INFO     :           3           0              NA        30.0
+INFO     :           4           0              NA        30.0
+INFO     :           5           0              NA        30.0
+INFO     :           6           0              NA        30.0
+INFO     :           7           0              NA        30.0
+INFO     :           8           0              NA        30.0
+INFO     :           9           0              NA        30.0
+INFO     :          10           0              NA        30.0
+INFO     :          11           0              NA        30.0
+INFO     :          12           0              NA        30.0
+INFO     :          13           0              NA        30.0
+INFO     :          14           0              NA        30.0
+INFO     :          15           0              NA        30.0
+INFO     :          16           0              NA        30.0
+INFO     :          17           0              NA        30.0
+INFO     :          18           0              NA        30.0
+INFO     :          19           0              NA        30.0
+INFO     :          20           0              NA        30.0
+INFO     :          21           0              NA        30.0
+INFO     :          22           0              NA        30.0
+INFO     :          23           0              NA        30.0
+INFO     :          24           0              NA        30.0
+INFO     :          25           0              NA        30.0
+INFO     :          26           0              NA        30.0
+INFO     :          27           0              NA        30.0
+INFO     :          28           0              NA        30.0
+INFO     :          29           0              NA        30.0
+INFO     :          30           0              NA        30.0
+INFO     :          31           0              NA        30.0
+INFO     :          32           0              NA        30.0
+INFO     :          33           0              NA        30.0
+INFO     :          34           0              NA        30.0
+INFO     :          35           0              NA        30.0
+INFO     :          36           0              NA        30.0
+INFO     :          37           0              NA        30.0
+INFO     :          38           0              NA        30.0
+INFO     :          39           0              NA        30.0
+INFO     :          40           0              NA        30.0
+INFO     :          41           0              NA        30.0
+INFO     :          42           0              NA        30.0
+INFO     :          43           0              NA        30.0
+INFO     :          44           0              NA        30.0
+INFO     :          45           0              NA        30.0
+INFO     :          46           0              NA        26.7
+INFO     :          47           0              NA        23.8
+INFO     : DP: best_placement: wpd: -1
+INFO     : Placement successful: 3 cells are placed
+INFO     : Peak congestion smeared over 4x4 of the chip is 0.00708617 at 78,101
+INFO     : Peak congestion smeared over 1/16 of the chip is 0.00708617 at 78,101
+INFO     : Peak congestion smeared over 1/4 of the chip is 0.00177154 at 78,116
+INFO     : Congestion-weighted HPWL per net: 9.29429
+INFO     : Reading placement constraints from 'C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.qplace'.
+INFO     : Finished Realigning Types (1 blocks needed type change)
+INFO     : Completed placement consistency check successfully.
+INFO     : Successfully created FPGA place file 'C:\Users\gfm16\OneDrive\Desktop\EFINIX_FPGAs\ToggleLED/outflow/ToggleLED.place'
+INFO     : Placement took 0.4054624 seconds [FlowMsg::StageDuration]
+INFO     :     Placement took 0.59375 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Placement virtual memory usage: begin = 100.096 MB, end = 98.948 MB, delta = -1.148 MB [FlowMsg::VMUsage]
+INFO     :     Placement peak virtual memory usage = 100.168 MB [FlowMsg::VMUsage::Peak]
+INFO     : Placement resident set memory usage: begin = 112.948 MB, end = 110.208 MB, delta = -2.74 MB [FlowMsg::RSSUsage]
+INFO     :     Placement peak resident set memory usage = 116.012 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage placement *****
+           

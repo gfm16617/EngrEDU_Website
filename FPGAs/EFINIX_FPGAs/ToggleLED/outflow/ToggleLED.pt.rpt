@@ -1,0 +1,146 @@
+
+Efinity Interface Designer Report
+Version: 2026.1.132
+Date: 2026-09-19 22:18
+
+Copyright (C) 2013 - 2026 Efinix Inc. All rights reserved.
+
+Device: T8F81
+Project: ToggleLED
+
+Package: 81-ball FBGA (final)
+Timing Model: C2 (final)
+Configuration Mode: active (x1)
+
+---------- Table of Contents (begin) ----------
+   1. Periphery Usage Summary
+   2. Generated Output Files
+   3. I/O Banks Summary
+   4. Global Connection Summary
+   5. Clock Region Usage Summary
+   6. Dual-Function Configuration Pin Usage
+   7. GPIO Usage Summary
+   8. PLL Usage Summary
+   9. Oscillator Usage Summary
+   10. JTAG Usage Summary
+---------- Table of Contents (end) ------------
+
+---------- 1. Periphery Usage Summary (begin) ----------
+gpio: 6 / 55 (10.91%)
+jtag: 0 / 2 (0.0%)
+osc: 0 / 1 (0.0%)
+pll: 0 / 1 (0.0%)
+---------- Periphery Usage Summary (end) ----------
+
+---------- 2. Generated Output Files (begin) ----------
+Interface Configuration: ToggleLED.interface.csv
+Peripheral Block Configuration: ToggleLED.lpf
+Pinout Report: ToggleLED.pinout.rpt
+Pinout CSV: ToggleLED.pinout.csv
+Timing Report: ToggleLED.pt_timing.rpt
+Timing SDC Template: ToggleLED.pt.sdc
+Verilog Template: ToggleLED_template.v
+---------- Generated Output Files (end) ----------
+
+---------- 3. I/O Banks Summary (begin) ----------
+
++----------+-------------+
+| I/O Bank | I/O Voltage |
++----------+-------------+
+|    1A    |    3.3 V    |
+|    1B    |    3.3 V    |
+|    1C    |    1.1 V    |
+|    2A    |    3.3 V    |
+|    2B    |    3.3 V    |
++----------+-------------+
+
+---------- I/O Banks Summary (end) ----------
+
+---------- 4. Global Connection Summary (begin) ----------
+
+No global connection was found in project.
+
+---------- Global Connection Summary (end) ----------
+
+---------- 5. Clock Region Usage Summary (begin) ----------
+
++--------------+----------------+
+| Clock Region | Used/Available |
++--------------+----------------+
+|      L0      |      0/4       |
+|      L1      |      0/4       |
+|      R0      |      0/4       |
+|      R1      |      0/4       |
++--------------+----------------+
+
+---------- Clock Region Usage Summary (end) ----------
+
+---------- 6. Dual-Function Configuration Pin Usage (begin) ----------
+
++---------------+----------+
+| Instance Name | Function |
++---------------+----------+
+|   BUTTON[1]   |  CBUS0   |
+|    LEDY[0]    | NSTATUS  |
+|    LEDY[1]    |  TEST_N  |
+|    LEDY[2]    |  CBUS1   |
+|    LEDY[3]    |  CBUS2   |
++---------------+----------+
+
+---------- Dual-Function Configuration Pin Usage (end) ----------
+
+---------- 7. GPIO Usage Summary (begin) ----------
+
+Global Unused Setting: input with weak pullup
+
++---------------+----------+--------+----------+--------------+----------+----------------------+-----------------------+-------------+
+| Instance Name | Resource |  Mode  | Register | Clock Region | I/O Bank |     I/O Standard     |        Pad Name       | Package Pin |
++---------------+----------+--------+----------+--------------+----------+----------------------+-----------------------+-------------+
+|   BUTTON[0]   | GPIOR_02 | input  |          |              |    2A    | 3.3 V LVTTL / LVCMOS | GPIOR_02_RESERVED_OUT |      C5     |
+|   BUTTON[1]   | GPIOR_15 | input  |          |              |    2A    | 3.3 V LVTTL / LVCMOS |     GPIOR_15_CBUS0    |      C9     |
+|    LEDY[0]    | GPIOL_21 | output |          |              |    1B    | 3.3 V LVTTL / LVCMOS |    GPIOL_21_NSTATUS   |      B3     |
+|    LEDY[1]    | GPIOR_37 | output |          |              |    2B    | 3.3 V LVTTL / LVCMOS |    GPIOR_37_TEST_N    |      J6     |
+|    LEDY[2]    | GPIOR_16 | output |          |              |    2A    | 3.3 V LVTTL / LVCMOS |  GPIOR_16_CTRL7_CBUS1 |      D7     |
+|    LEDY[3]    | GPIOR_17 | output |          |              |    2A    | 3.3 V LVTTL / LVCMOS |  GPIOR_17_CTRL6_CBUS2 |      D8     |
++---------------+----------+--------+----------+--------------+----------+----------------------+-----------------------+-------------+
+
+
+Input GPIO Configuration:
+=========================
+
++---------------+-----------+---------------------+-----------------+--------------+-----------------+
+| Instance Name | Input Pin | Alternate Input Pin | Input Clock Pin | Pull Up/Down | Schmitt Trigger |
++---------------+-----------+---------------------+-----------------+--------------+-----------------+
+|   BUTTON[0]   | BUTTON[0] |                     |                 | weak pullup  |     Disable     |
+|   BUTTON[1]   | BUTTON[1] |                     |                 | weak pullup  |     Disable     |
++---------------+-----------+---------------------+-----------------+--------------+-----------------+
+
+Output GPIO Configuration:
+==========================
+
++---------------+------------+------------------+----------------+-----------+
+| Instance Name | Output Pin | Output Clock Pin | Drive Strength | Slew Rate |
++---------------+------------+------------------+----------------+-----------+
+|    LEDY[0]    |  LEDY[0]   |                  |       3        |  Disable  |
+|    LEDY[1]    |  LEDY[1]   |                  |       3        |  Disable  |
+|    LEDY[2]    |  LEDY[2]   |                  |       3        |  Disable  |
+|    LEDY[3]    |  LEDY[3]   |                  |       3        |  Disable  |
++---------------+------------+------------------+----------------+-----------+
+
+---------- GPIO Usage Summary (end) ----------
+
+---------- 8. PLL Usage Summary (begin) ----------
+
+No PLL was configured
+
+---------- 9. Oscillator Usage Summary (begin) ----------
+
+No Oscillator was configured
+
+---------- Oscillator Usage Summary (end) ----------
+
+---------- 10. JTAG Usage Summary (begin) ----------
+
+No JTAG was configured
+
+---------- JTAG Usage Summary (end) ----------
