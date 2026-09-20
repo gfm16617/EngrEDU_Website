@@ -1,0 +1,204 @@
+           
+           Efinix FPGA Placement and Routing.
+           Version: 2026.1.132 
+           Compiled: May 29 2026.
+           
+           Copyright (C) 2013 - 2026 Efinix, Inc. All rights reserved.
+
+           
+           The Tool Is Based on VPR of University of Toronto,
+           a free open source code under MIT license.
+           
+           
+INFO     : Running Placement and Routing for Family "Trion", Device "T8F81" ...
+           
+           ***** Beginning stage netlist pre-processing ... *****
+INFO     : Successfully read in VDB netlist file C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.vdb [DBMsg::VdbFileRead]
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+INFO     : VDB Netlist Checker took 0.0009882 seconds [FlowMsg::StageDuration]
+INFO     :     VDB Netlist Checker took 0.03125 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : VDB Netlist Checker virtual memory usage: begin = 99.58 MB, end = 99.64 MB, delta = 0.06 MB [FlowMsg::VMUsage]
+INFO     :     VDB Netlist Checker peak virtual memory usage = 99.648 MB [FlowMsg::VMUsage::Peak]
+INFO     : VDB Netlist Checker resident set memory usage: begin = 106.464 MB, end = 106.86 MB, delta = 0.396 MB [FlowMsg::RSSUsage]
+INFO     :     VDB Netlist Checker peak resident set memory usage = 106.86 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Reading core interface constraints file "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Found 0 constant generator nets [DBMsg::NetlistConstGeneratorCount]
+INFO     : Pass 0: Swept away 0 nets with no fanout [DBMsg::NetlistNetsSweptThisPass]
+INFO     : Pass 0: Swept away 0 blocks with no fanout [DBMsg::NetlistBlocksSweptThisPass]
+INFO     : Swept away 0 nets and 0 blocks in total [DBMsg::NetlistTotalSwept]
+INFO     : Removed 0 LUT buffers [DBMsg::NetlistRemovedLUTBuffers]
+INFO     : Successfully read in VDB netlist file C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.vdb [DBMsg::VdbFileRead]
+INFO     : Netlist pre-processing took 0.0066539 seconds [FlowMsg::StageDuration]
+INFO     :     Netlist pre-processing took 0.03125 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Netlist pre-processing virtual memory usage: begin = 99.58 MB, end = 99.76 MB, delta = 0.18 MB [FlowMsg::VMUsage]
+INFO     :     Netlist pre-processing peak virtual memory usage = 99.768 MB [FlowMsg::VMUsage::Peak]
+INFO     : Netlist pre-processing resident set memory usage: begin = 106 MB, end = 107.512 MB, delta = 1.512 MB [FlowMsg::RSSUsage]
+INFO     :     Netlist pre-processing peak resident set memory usage = 107.512 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage netlist pre-processing *****
+           
+           ***** Beginning stage pre-packing ... *****
+           ***** Ending stage pre-packing *****
+           
+           ***** Beginning stage packing ... *****
+INFO     : Generate proto netlist for file "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/work_pnr\PMOD_DTx2.net_proto" took 0.002 seconds
+INFO     : Creating IO constraints file 'C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/work_pnr\PMOD_DTx2.io_place'
+INFO     : Packing took 0.0026085 seconds [FlowMsg::StageDuration]
+INFO     :     Packing took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Packing virtual memory usage: begin = 99.76 MB, end = 99.76 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Packing peak virtual memory usage = 99.768 MB [FlowMsg::VMUsage::Peak]
+INFO     : Packing resident set memory usage: begin = 108.172 MB, end = 108.776 MB, delta = 0.604 MB [FlowMsg::RSSUsage]
+INFO     :     Packing peak resident set memory usage = 108.776 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage packing *****
+           
+INFO     : Read proto netlist file C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/work_pnr\PMOD_DTx2.net_proto
+INFO     : Read proto netlist for file "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/work_pnr\PMOD_DTx2.net_proto" took 0 seconds
+INFO     : Setup net and block data structure took 0.001 seconds
+INFO     : Reading core interface constraints file "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+           ***** Beginning stage packed netlist loading ... *****
+INFO     : Read proto netlist file C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/work_pnr\PMOD_DTx2.net_proto
+INFO     : Read proto netlist for file "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/work_pnr\PMOD_DTx2.net_proto" took 0 seconds
+INFO     : Setup net and block data structure took 0.001 seconds
+INFO     : Packed netlist loading took 0.0014325 seconds [FlowMsg::StageDuration]
+INFO     :     Packed netlist loading took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Packed netlist loading virtual memory usage: begin = 100.072 MB, end = 100.072 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Packed netlist loading peak virtual memory usage = 100.08 MB [FlowMsg::VMUsage::Peak]
+INFO     : Packed netlist loading resident set memory usage: begin = 111.588 MB, end = 111.612 MB, delta = 0.024 MB [FlowMsg::RSSUsage]
+INFO     :     Packed netlist loading peak resident set memory usage = 111.612 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage packed netlist loading *****
+           
+           ***** Beginning stage pre-placement ... *****
+           
+           ***** Ending stage pre-placement *****
+           
+INFO     : No SDC file found.  Using default timing constraint of 1 ns.
+INFO     : NOTE:  Use --sdc_file <SDC_FILE> to override this behavior.
+INFO     : Creating clock 'clk' with 1 sources
+           ***** Beginning stage initial placement ... *****
+INFO     : Reading core interface constraints file "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Writing IO placement constraints to "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow\PMOD_DTx2.interface.io" [DBMsg::IOPlacementConstraintsFileWriting]
+INFO     : Reading placement constraints from 'C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow\PMOD_DTx2.interface.io'.
+INFO     : Reading placement constraints from 'C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/work_pnr\PMOD_DTx2.io_place'.
+WARNING  : Clock source clk does not use a dedicated clock pad, so extra clock insertion delay is added
+           ***** Ending stage initial placement *****
+           
+           ***** Beginning stage placement ... *****
+INFO     : Chip::LoadDelayLookupTable
+INFO     : Starting Global Placer with 8 threads ...
+            ----------     -------  --------------     -------
+             Iteration       WHPWL Worst Slack (ps) Convergence
+            ----------     -------  --------------     -------
+INFO     :           1        1274           -5512        53.1%
+INFO     :           2        1235           -5409        53.5%
+INFO     :           3        1252           -5512        53.7%
+INFO     :           4        1273           -5409        53.7%
+INFO     :           5        1208           -5512        54.2%
+INFO     :           6        1235           -5511        56.5%
+INFO     :           7        1228           -5511        61.4%
+INFO     :           8        1133           -5512        67.2%
+INFO     :           9        1070           -6556        67.8%
+INFO     :          10        1061           -5269        71.3%
+INFO     :          11        1079           -5729        71.3%
+INFO     :          12        1070           -5608        72.3%
+INFO     :          13        1053           -5608        75.2%
+INFO     :          14        1038           -7054        76.9%
+INFO     :          15        1023           -6556        81.7%
+INFO     :          16        1059           -7093        81.7%
+INFO     :          17        1023           -6952        82.2%
+INFO     :          18        1042           -6451        84.4%
+INFO     :          19        1042           -6451        84.4%
+INFO     :          20        1028           -6499        84.4%
+INFO     :          21        1002           -6828        86.0%
+INFO     :          22        1019           -6924        86.0%
+INFO     :          23        1010           -6924        86.0%
+INFO     :          24        1010           -6924        86.0%
+INFO     :          25        1016           -6735        86.0%
+INFO     :          26        1050           -6924        86.0%
+INFO     :          27        1030           -6682        87.7%
+INFO     :          28        1011           -6924        87.7%
+INFO     :          29        1033           -7701        87.7%
+INFO     :          30        1026           -7102        89.1%
+INFO     :          31        1034           -7102        89.1%
+INFO     :          32        1024           -7102        89.9%
+INFO     :          33        1032           -7102        89.9%
+INFO     :          34        1007           -7102        90.4%
+INFO     :          35        1007           -6860        93.6%
+INFO     :          36        1007           -6860        93.8%
+INFO     :          37        1007           -6860        96.5%
+INFO     :          38        1007           -6999        96.5%
+INFO     :          39        1007           -6999        97.1%
+INFO     :          40        1007           -6999        97.6%
+INFO     : GP: best_placement: wpd: 7006.07
+INFO     : Starting Annealer
+            ----------     -------  --------------     -------
+             Iteration       WHPWL  Delay Max (ps)     R Limit
+            ----------     -------  --------------     -------
+INFO     :           0         132            7953        30.0
+INFO     :           1         147            8942        30.0
+INFO     :           2         143            8277        29.4
+INFO     :           3         150            7132        28.5
+INFO     :           4         145            7132        27.7
+INFO     :           5         143            7132        26.9
+INFO     :           6         149            7241        26.3
+INFO     :           7         134            7132        25.5
+INFO     :           8         124            7132        24.3
+INFO     :           9         124            7241        23.4
+INFO     :          10         118            7241        22.6
+INFO     :          11          93            7132        21.8
+INFO     :          12          98            7241        20.8
+INFO     :          13          93            7132        19.8
+INFO     :          14          92            7241        18.8
+INFO     :          15          95            7625        18.1
+INFO     :          16          98            7764        17.2
+INFO     :          17          95            7132        16.5
+INFO     :          18          91            7241        16.0
+INFO     :          19         101            7132        15.3
+INFO     :          20         105            7625        15.0
+INFO     :          21         102            7241        14.4
+INFO     :          22         100            7764        14.0
+INFO     :          23         124            7302        13.5
+INFO     :          24         120            7241        13.0
+INFO     :          25         118            7132        12.5
+INFO     :          26         105            7241        12.1
+INFO     :          27          96            7241        11.6
+INFO     :          28          94            7560        11.3
+INFO     :          29          90            7132        10.9
+INFO     :          30          82            7241        10.4
+INFO     :          31          85            7132        10.0
+INFO     :          32          78            7679         9.6
+INFO     :          33          93            7482         9.3
+INFO     :          34          90            7591         8.9
+INFO     :          35          80            8379         8.5
+INFO     :          36          87            7349         8.2
+INFO     :          37          77            7591         7.9
+INFO     :          38          75            8468         7.6
+INFO     :          39          77            8359         7.2
+INFO     :          40          81            7349         7.0
+INFO     :          41          82            7412         6.7
+INFO     :          42          86            7591         6.4
+INFO     :          43          89            7654         6.1
+INFO     :          44          96            7482         5.9
+INFO     :          45          92            7591         5.6
+INFO     :          46          87            7412         5.1
+INFO     :          47          92            7349         4.5
+INFO     : DP: best_placement: wpd: 6244.16
+INFO     : Placement successful: 95 cells are placed
+INFO     : Peak congestion smeared over 4x4 of the chip is 0.106641 at 13,86
+INFO     : Peak congestion smeared over 1/16 of the chip is 0.106641 at 13,86
+INFO     : Peak congestion smeared over 1/4 of the chip is 0.0372112 at 0,90
+INFO     : Congestion-weighted HPWL per net: 7.4258
+INFO     : Reading placement constraints from 'C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.qplace'.
+INFO     : Finished Realigning Types (2 blocks needed type change)
+INFO     : Completed placement consistency check successfully.
+INFO     : Successfully created FPGA place file 'C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.place'
+INFO     : Placement took 0.7135729 seconds [FlowMsg::StageDuration]
+INFO     :     Placement took 0.9375 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Placement virtual memory usage: begin = 100.072 MB, end = 97.448 MB, delta = -2.624 MB [FlowMsg::VMUsage]
+INFO     :     Placement peak virtual memory usage = 100.116 MB [FlowMsg::VMUsage::Peak]
+INFO     : Placement resident set memory usage: begin = 112.94 MB, end = 111.808 MB, delta = -1.132 MB [FlowMsg::RSSUsage]
+INFO     :     Placement peak resident set memory usage = 116.308 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage placement *****
+           

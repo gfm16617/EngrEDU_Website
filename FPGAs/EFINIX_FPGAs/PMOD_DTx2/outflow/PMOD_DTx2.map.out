@@ -1,0 +1,110 @@
+INFO     : Efinix FPGA Synthesis.
+INFO     : Version: 2026.1.132
+INFO     : Compiled: May 29 2026.
+INFO     : 
+INFO     : Copyright (C) 2013 - 2026 Efinix, Inc. All rights reserved.
+
+INFO     : Reading project database "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2.xml" [FlowMsg::ProjectDatabaseReading]
+INFO     : Maximum concurrency has been set to 8 [FlowMsg::MaxThreads]
+INFO     : Reading project database "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2.xml" [FlowMsg::ProjectDatabaseReading]
+INFO     : ***** Beginning Analysis ... *****
+INFO     : default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" [VHDL-1504]
+INFO     : Restoring all Verilog modules from file 'C:/Efinity/2026.1/sim_models/maplib/perilib_efxlib_parsetree.vdb' [VERI-2484]
+INFO     : Restoring all Verilog modules from file 'C:/Efinity/2026.1/sim_models/maplib/maplib_efxlib_parsetree.vdb' [VERI-2484]
+INFO     : Analyzing Verilog file 'C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\counterHex.v' [VERI-1482]
+INFO     : Analysis took 0.0048049 seconds [FlowMsg::StageDuration]
+INFO     :     Analysis took 0.015625 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Analysis virtual memory usage: begin = 59.792 MB, end = 59.808 MB, delta = 0.016 MB [FlowMsg::VMUsage]
+INFO     :     Analysis peak virtual memory usage = 59.816 MB [FlowMsg::VMUsage::Peak]
+INFO     : Analysis resident set memory usage: begin = 64 MB, end = 66.684 MB, delta = 2.684 MB [FlowMsg::RSSUsage]
+INFO     :     Analysis peak resident set memory usage = 66.684 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Analysis ... *****
+INFO     : ***** Beginning Elaboration ... *****
+INFO     : C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v(1): compiling module 'main' [VERI-1018]
+INFO     : C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\counterHex.v(1): compiling module 'counterHex' [VERI-1018]
+INFO     : C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v(1): compiling module 'PMOD_DTx2_Driver' [VERI-1018]
+INFO     : Elaboration took 0.0018643 seconds [FlowMsg::StageDuration]
+INFO     :     Elaboration took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Elaboration virtual memory usage: begin = 59.808 MB, end = 59.808 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Elaboration peak virtual memory usage = 59.816 MB [FlowMsg::VMUsage::Peak]
+INFO     : Elaboration resident set memory usage: begin = 66.728 MB, end = 67.964 MB, delta = 1.236 MB [FlowMsg::RSSUsage]
+INFO     :     Elaboration peak resident set memory usage = 67.964 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Elaboration ... *****
+INFO     : ... Setting Synthesis Option: mode=speed
+INFO     : ***** Beginning Reading Mapping Library ... *****
+INFO     : Reading Mapping Library took 0.001177 seconds [FlowMsg::StageDuration]
+INFO     :     Reading Mapping Library took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Reading Mapping Library virtual memory usage: begin = 63.4 MB, end = 63.4 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Reading Mapping Library peak virtual memory usage = 63.4 MB [FlowMsg::VMUsage::Peak]
+INFO     : Reading Mapping Library resident set memory usage: begin = 70.292 MB, end = 70.368 MB, delta = 0.076 MB [FlowMsg::RSSUsage]
+INFO     :     Reading Mapping Library peak resident set memory usage = 70.368 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Reading Mapping Library ... *****
+INFO     : ... Pre-synthesis checks begin
+WARNING  : The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven. [EFX-0256]
+WARNING  : The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven. [EFX-0256]
+WARNING  : The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven. [EFX-0256]
+WARNING  : Removing redundant signal : seven_segment.value[3:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:36) [EFX-0200]
+WARNING  : Removing redundant signal : seven_segment[6:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:35) [EFX-0200]
+WARNING  : Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4) [EFX-0201]
+INFO     : ... Pre-synthesis checks end (Real time : 0s)
+INFO     : ... NameSpace init begin
+INFO     : ... NameSpace init end (Real time : 0s)
+INFO     : ... Mapping design "main"
+INFO     : ... Hierarchical pre-synthesis "counterHex" begin
+INFO     : ... Hierarchical pre-synthesis "counterHex" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" begin
+INFO     : ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "main" begin
+INFO     : ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+INFO     : ... Flat optimizations begin
+INFO     : ... Flat optimizations end (Real time : 0s)
+INFO     : ... Flat synthesis begin
+INFO     : ... Flat synthesis end (Real time : 0s)
+INFO     : ... Flat optimizations begin
+INFO     : ... Flat optimizations end (Real time : 0s)
+INFO     : ... Check and break combinational loops begin
+INFO     : ... Check and break combinational loops end (Real time : 0s)
+INFO     : ... Sequential Optimization begin
+INFO     : ... Clock Network 'clk' with 57 loads will be considered for sequential optimization.
+INFO     : ... Sequential Optimization deduced 3 equivalent points.
+INFO     : ... Sequential Optimization end (Real time : 0s)
+INFO     : ... Setup for logic synthesis begin
+INFO     : ... Setup for logic synthesis end (Real time : 0s)
+INFO     : ... LUT mapping begin
+INFO     : ... LS, strategy: 3, nd: 35, ed: 132, lv: 3, pw: 143.90
+INFO     : ... LUT mapping end (Real time : 1s)
+INFO     : ... Post-synthesis Verific netlist creation begin
+INFO     : ... Post-synthesis Verific netlist creation end (Real time : 0s)
+INFO     : ... Postmap Retiming Optimization begin
+INFO     : ... Using advanced retiming technique.
+INFO     : ... Clock Network 'clk~clk' with 57 loads will be considered for retiming optimization.
+INFO     : ... Performed 8 retime moves.
+INFO     : ... Postmap Retiming Optimization end (Real time : 0s)
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+INFO     : VDB Netlist Checker took 0.0001702 seconds [FlowMsg::StageDuration]
+INFO     :     VDB Netlist Checker took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : VDB Netlist Checker virtual memory usage: begin = 59.992 MB, end = 60 MB, delta = 0.008 MB [FlowMsg::VMUsage]
+INFO     :     VDB Netlist Checker peak virtual memory usage = 107.536 MB [FlowMsg::VMUsage::Peak]
+INFO     : VDB Netlist Checker resident set memory usage: begin = 76.584 MB, end = 76.628 MB, delta = 0.044 MB [FlowMsg::RSSUsage]
+INFO     :     VDB Netlist Checker peak resident set memory usage = 111.708 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Resource Summary 
+INFO     : ======================================= 
+INFO     : EFX_ADD                 : 	45
+INFO     : EFX_LUT4                : 	35
+INFO     : EFX_FF                  : 	90
+INFO     : EFX_GBUFCE              : 	1
+INFO     : ======================================= 
+INFO     : ... Post-Map Verilog Writer begin
+INFO     : Writing netlist 'main' to Verilog file 'C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.map.v' [VDB-1030]
+INFO     : ... Post-Map Verilog Writer end (Real time : 0s)
+INFO     : The entire flow of EFX_MAP took 1.1427732 seconds [FlowMsg::StageDuration]
+INFO     :     The entire flow of EFX_MAP took 0.875 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : The entire flow of EFX_MAP virtual memory usage: begin = 19.268 MB, end = 65.264 MB, delta = 45.996 MB [FlowMsg::VMUsage]
+INFO     :     The entire flow of EFX_MAP peak virtual memory usage = 107.536 MB [FlowMsg::VMUsage::Peak]
+INFO     : The entire flow of EFX_MAP resident set memory usage: begin = 19.812 MB, end = 79.02 MB, delta = 59.208 MB [FlowMsg::RSSUsage]
+INFO     :     The entire flow of EFX_MAP peak resident set memory usage = 111.708 MB [FlowMsg::RSSUsage::Peak]

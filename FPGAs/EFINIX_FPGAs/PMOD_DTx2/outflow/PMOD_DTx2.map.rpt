@@ -1,0 +1,106 @@
+Efinity Synthesis report for project PMOD_DTx2
+Version: 2026.1.132
+Generated at: Sep 20, 2026 00:41:03
+Copyright (C) 2013 - 2026  All rights reserved.
+
+Top-level Entity Name : main
+
+family : Trion
+device : T8F81
+project : PMOD_DTx2
+root : main
+I,include : C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2
+binary-db : C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.vdb
+insert-ios : 0
+max-carry-cascade : 160
+max_mult : -1
+max_ram : -1
+mode : speed
+output-dir : C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow
+proj_curr_path : C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2
+project : PMOD_DTx2
+project-xml : C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2.xml
+root : main
+work-dir : C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/work_syn
+write-efx-verilog : C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.map.v
+write-premap-module : C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.elab.vdb
+
+File List:
+
+C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v
+C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v
+C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\counterHex.v
+
+### ### Report Section Start ### ###
+
+
+### ### EFX_FF CE enables (begin) ### ### ###
+
+Total number of enable signals: 2
+Total number of FFs with enable signals: 23
++-------------------+------------------+
+|CE Signal          |Number of FF loads|
++-------------------+------------------+
+|counter/equal_5/n47|               22 |
+|display/equal_4/n31|                1 |
++-------------------+------------------+
+
+### ### EFX_FF CE enables (end) ### ### ###
+
+### ### EFX_FF SR set/reset (begin) ### ### ###
+
+Total number of set/reset signals: 3
+Total number of FFs with set/reset signals: 81
++-------------------+------------------+
+|SR Signal          |Number of FF loads|
++-------------------+------------------+
+|counter/n179       |               39 |
+|BUTTON[1]          |               22 |
+|display/equal_4/n31|               20 |
++-------------------+------------------+
+
+### ### EFX_FF SR set/reset (end) ### ### ###
+
+### ### Module Resource Usage Distribution Estimates (begin) ### ###
+
+**Note: some resources maybe grouped under different hierarchy due to optimization and LUT mapping
+
+Module                            FFs      ADDs      LUTs      RAMs DSP/MULTs
+---------------------------       ---      ----      ----      ---- ---------
+main:main                       90(0)     45(0)     35(0)      0(0)      0(0)
+ +counter:counterHex           61(61)    30(30)    23(23)      0(0)      0(0)
+ +display:PMOD_DTx2_Driver     29(29)    15(15)    12(12)      0(0)      0(0)
+
+### ### Module Resource Usage Distribution Estimates (end) ### ###
+
+
+### ### DSP Usage Report (begin) ### ### ### 
+
+ No DSP in design
+
+### ### Clock Load Distribution Report (begin) ### ###
+
++-----+----------+------------+----------------+
+|Clock|Flip-Flops|Memory Ports|Multipliers/DSPs|
++-----+----------+------------+----------------+
+|clk  |       90 |          0 |              0 |
++-----+----------+------------+----------------+
+
+### ### Clock Load Distribution Report (end) ### ###
+
+### ### Resource Summary (begin) ### ### ### 
+
+INPUT  PORTS    : 	3
+OUTPUT PORTS    : 	12
+
+EFX_ADD                 : 	45
+EFX_LUT4                : 	35
+   1-2  Inputs          : 	0
+   3    Inputs          : 	8
+   4    Inputs          : 	27
+EFX_FF                  : 	90
+EFX_GBUFCE              : 	1
+### ### Resource Summary (end) ### ### ###
+
+Plain synthesis (without verilog dump and post-map checks) time : 1s
+Elapsed synthesis time : 1s

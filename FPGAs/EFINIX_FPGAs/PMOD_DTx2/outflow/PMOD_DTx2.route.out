@@ -1,0 +1,113 @@
+           
+           Efinix FPGA Placement and Routing.
+           Version: 2026.1.132 
+           Compiled: May 29 2026.
+           
+           Copyright (C) 2013 - 2026 Efinix, Inc. All rights reserved.
+
+           
+           The Tool Is Based on VPR of University of Toronto,
+           a free open source code under MIT license.
+           
+           
+INFO     : Running Placement and Routing for Family "Trion", Device "T8F81" ...
+           
+           ***** Beginning stage Routing graph generation ... *****
+INFO     : Read ipin pattern from C:/Efinity/2026.1/arch/./routing/ipin_oph.xml
+INFO     : Finished parsing ipin pattern file 'C:/Efinity/2026.1/arch/./routing/ipin_oph.xdb'.
+INFO     : Finished parsing switch_block file 'C:/Efinity/2026.1/arch/.\routing\sb_connectivity_subset.xdb'.
+INFO     : BuildGraph process took 0.4058585 seconds [FlowMsg::StageDuration]
+INFO     :     BuildGraph process took 0.359375 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : BuildGraph process virtual memory usage: begin = 97.448 MB, end = 140.632 MB, delta = 43.184 MB [FlowMsg::VMUsage]
+INFO     :     BuildGraph process peak virtual memory usage = 140.632 MB [FlowMsg::VMUsage::Peak]
+INFO     : BuildGraph process resident set memory usage: begin = 111.948 MB, end = 158.352 MB, delta = 46.404 MB [FlowMsg::RSSUsage]
+INFO     :     BuildGraph process peak resident set memory usage = 158.352 MB [FlowMsg::RSSUsage::Peak]
+INFO     : check rr_graph process took 0.0139187 seconds [FlowMsg::StageDuration]
+INFO     :     check rr_graph process took 0.015625 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : check rr_graph process virtual memory usage: begin = 140.632 MB, end = 140.632 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     check rr_graph process peak virtual memory usage = 140.632 MB [FlowMsg::VMUsage::Peak]
+INFO     : check rr_graph process resident set memory usage: begin = 158.364 MB, end = 158.42 MB, delta = 0.056 MB [FlowMsg::RSSUsage]
+INFO     :     check rr_graph process peak resident set memory usage = 158.42 MB [FlowMsg::RSSUsage::Peak]
+INFO     : Generated 397509 RR nodes and 1462104 RR edges [DBMsg::DatabaseRoutingGraphStats]
+INFO     : This design has 0 global control net(s). See C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow\PMOD_DTx2.route.rpt for details.
+INFO     : Routing graph took 0.4491938 seconds [FlowMsg::StageDuration]
+INFO     :     Routing graph took 0.390625 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Routing graph virtual memory usage: begin = 97.448 MB, end = 140.632 MB, delta = 43.184 MB [FlowMsg::VMUsage]
+INFO     :     Routing graph peak virtual memory usage = 140.632 MB [FlowMsg::VMUsage::Peak]
+INFO     : Routing graph resident set memory usage: begin = 111.82 MB, end = 158.492 MB, delta = 46.672 MB [FlowMsg::RSSUsage]
+INFO     :     Routing graph peak resident set memory usage = 158.492 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage Routing graph generation *****
+           
+           ***** Beginning stage routing ... *****
+INFO     : No SDC file found.  Using default timing constraint of 1 ns.
+INFO     : NOTE:  Use --sdc_file <SDC_FILE> to override this behavior.
+INFO     : Creating clock 'clk' with 1 sources
+INFO     :  ---------      -------     --------------      -------------
+INFO     :  Iteration      Overuse     Crit Path (ns)      Calc Time (s)
+INFO     :  ---------      -------     --------------      -------------
+INFO     :          1          189              10.01             0.0167
+INFO     :          2           41              9.729             0.0104
+INFO     :          3           11              9.802            0.00966
+INFO     :          4            1              9.802            0.00723
+INFO     :          5            0              9.729            0.00514
+           
+INFO     : Successfully routed netlist after 5 routing iterations and 226791 heapops
+INFO     : Completed net delay value cross check successfully.
+           ***** Beginning stage routing check ... *****
+           ***** Ending stage routing check *****
+           
+INFO     : Serial number (magic cookie) for the routing is: 29994836
+INFO     : Netlist fully routed.
+INFO     : Successfully created FPGA route file 'C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.route'
+INFO     : Routing took 0.13395 seconds [FlowMsg::StageDuration]
+INFO     :     Routing took 0.140625 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Routing virtual memory usage: begin = 140.632 MB, end = 153.136 MB, delta = 12.504 MB [FlowMsg::VMUsage]
+INFO     :     Routing peak virtual memory usage = 153.136 MB [FlowMsg::VMUsage::Peak]
+INFO     : Routing resident set memory usage: begin = 158.492 MB, end = 171.732 MB, delta = 13.24 MB [FlowMsg::RSSUsage]
+INFO     :     Routing peak resident set memory usage = 171.732 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage routing *****
+           
+           ***** Beginning stage final timing analysis ... *****
+INFO     : No SDC file found.  Using default timing constraint of 1 ns.
+INFO     : NOTE:  Use --sdc_file <SDC_FILE> to override this behavior.
+INFO     : Creating clock 'clk' with 1 sources
+Maximum possible analyzed clocks frequency
+ Clock Name  Period (ns)  Frequency (MHz)     Edge
+    clk         9.869        101.327         (R-R)
+
+Geomean max period: 9.869
+
+Setup (Max) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+      clk              clk             1.000            -8.869           (R-R)
+
+Hold (Min) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+      clk              clk             0.000            0.643            (R-R)
+
+WARNING  : Clock domain between clk (rising) and clk (rising) may not meet (slack: -8.869 ns) the setup (max) timing requirement
+INFO     : Write Timing Report to "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow\PMOD_DTx2.timing.rpt" ...
+INFO     : final timing analysis took 0.0594902 seconds [FlowMsg::StageDuration]
+INFO     :     final timing analysis took 0.0625 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : final timing analysis virtual memory usage: begin = 153.136 MB, end = 153.136 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     final timing analysis peak virtual memory usage = 153.136 MB [FlowMsg::VMUsage::Peak]
+INFO     : final timing analysis resident set memory usage: begin = 171.752 MB, end = 172.284 MB, delta = 0.532 MB [FlowMsg::RSSUsage]
+INFO     :     final timing analysis peak resident set memory usage = 172.284 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage final timing analysis *****
+           
+           ***** Beginning stage bitstream generation ... *****
+INFO     : Reading core interface constraints file "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/outflow/PMOD_DTx2.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Finished writing bitstream file C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2/work_pnr\PMOD_DTx2.lbf.
+INFO     : Bitstream generation took 0.0557354 seconds [FlowMsg::StageDuration]
+INFO     :     Bitstream generation took 0.0625 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Bitstream generation virtual memory usage: begin = 153.136 MB, end = 153.136 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Bitstream generation peak virtual memory usage = 153.136 MB [FlowMsg::VMUsage::Peak]
+INFO     : Bitstream generation resident set memory usage: begin = 172.344 MB, end = 172.916 MB, delta = 0.572 MB [FlowMsg::RSSUsage]
+INFO     :     Bitstream generation peak resident set memory usage = 172.916 MB [FlowMsg::RSSUsage::Peak]
+INFO     : The entire flow of EFX_PNR took 1.9890789 seconds [FlowMsg::StageDuration]
+INFO     :     The entire flow of EFX_PNR took 2.078125 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : The entire flow of EFX_PNR virtual memory usage: begin = 20.276 MB, end = 153.136 MB, delta = 132.86 MB [FlowMsg::VMUsage]
+INFO     :     The entire flow of EFX_PNR peak virtual memory usage = 153.136 MB [FlowMsg::VMUsage::Peak]
+INFO     : The entire flow of EFX_PNR resident set memory usage: begin = 22.72 MB, end = 172.98 MB, delta = 150.26 MB [FlowMsg::RSSUsage]
+INFO     :     The entire flow of EFX_PNR peak resident set memory usage = 172.98 MB [FlowMsg::RSSUsage::Peak]

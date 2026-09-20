@@ -1,0 +1,10 @@
+sep=\t
+Module Resource Usage Distribution Estimates
+Generated at: Sep 20, 2026 00:41:03
+
+Note: some resources maybe grouped under different hierarchy due to optimization and LUT mapping
+
+Module	       FFs	      ADDs	      LUTs	      RAMs	 DSP/MULTs
+main:main                  	    90(0)	    45(0)	    35(0)	     0(0)	     0(0)	
+ +counter:counterHex       	   61(61)	   30(30)	   23(23)	     0(0)	     0(0)	
+ +display:PMOD_DTx2_Driver 	   29(29)	   15(15)	   12(12)	     0(0)	     0(0)	

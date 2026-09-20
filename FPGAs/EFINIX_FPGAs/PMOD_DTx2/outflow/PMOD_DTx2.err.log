@@ -1,0 +1,144 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:18:37
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] Post-synthesis netlist has only vcc and gnd nets because all logic is eliminated. Legal, but will cause router to crash. (VDB-9009) 
+[EFX-0010 VERI-ERROR] Found 1 errors in the post-synthesis netlist. 
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:19:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:20:03
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:21:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:21:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:22:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:23:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:23:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:24:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:25:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:25:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:30:26
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot find port 'digit0' on instantiated module 'PMOD_DTx2_Driver' (VERI-1010) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:13)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:30:51
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot find port 'digit0' on instantiated module 'PMOD_DTx2_Driver' (VERI-1010) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:13)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:31:07
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot find port 'digit0' on instantiated module 'PMOD_DTx2_Driver' (VERI-1010) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:13)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:31:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:32:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:34:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:36:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:38:55
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] index 4 is out of range [3:0] for 'count' (VERI-1216) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:22)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:39:03
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] index 4 is out of range [3:0] for 'count' (VERI-1216) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:22)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:39:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:41:03
+///////////////////////////////////
+

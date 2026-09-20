@@ -1,0 +1,1041 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:18:37
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[0]' wire 'LEDY[0]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[0]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 0, pw: 0.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:2)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0010 VERI-ERROR] Post-synthesis netlist has only vcc and gnd nets because all logic is eliminated. Legal, but will cause router to crash. (VDB-9009) 
+[EFX-0011 VERI-WARNING] Found 3 warnings in the post-synthesis netlist. 
+[EFX-0010 VERI-ERROR] Found 1 errors in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:19:26
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 1.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:2)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:20:03
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 1.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:2)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:21:00
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 1.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:2)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:21:34
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 1.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:2)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:22:30
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 1.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:2)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:23:19
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 1.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:2)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:23:58
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 1.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:2)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:24:43
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 1.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:2)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:25:20
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 1.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:2)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:25:53
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 0, ed: 0, lv: 1, pw: 1.00
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Performed 0 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port clk is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:2)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 2 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:30:26
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0010 VERI-ERROR] cannot find port 'digit0' on instantiated module 'PMOD_DTx2_Driver' (VERI-1010) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:13)
+[EFX-0012 VERI-INFO] 'PMOD_DTx2_Driver' is declared here (VERI-1310) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:1)
+[EFX-0011 VERI-WARNING] port 'digit2' remains unconnected for this instance (VERI-1927) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:17)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:30:51
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0010 VERI-ERROR] cannot find port 'digit0' on instantiated module 'PMOD_DTx2_Driver' (VERI-1010) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:13)
+[EFX-0012 VERI-INFO] 'PMOD_DTx2_Driver' is declared here (VERI-1310) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:1)
+[EFX-0011 VERI-WARNING] port 'digit2' remains unconnected for this instance (VERI-1927) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:17)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:31:07
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0010 VERI-ERROR] cannot find port 'digit0' on instantiated module 'PMOD_DTx2_Driver' (VERI-1010) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:13)
+[EFX-0012 VERI-INFO] 'PMOD_DTx2_Driver' is declared here (VERI-1310) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:1)
+[EFX-0011 VERI-WARNING] port 'digit2' remains unconnected for this instance (VERI-1927) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:17)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:31:28
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0012 VERI-INFO] compiling module 'PMOD_DTx2_Driver' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0200 WARNING] Removing redundant signal : seven_segment[6:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:21)
+[EFX-0200 WARNING] Removing redundant signal : seven_segment.value[3:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:22)
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[0]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[1]' is tied to constant (=1).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[2]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[3]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit2[0]' is tied to constant (=1).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit2[1]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit2[2]' is tied to constant (=1).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit2[3]' is tied to constant (=0).
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Clock Network 'clk' with 19 loads will be considered for sequential optimization.
+[EFX-0000 INFO] ... Sequential Optimization deduced 0 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 5, ed: 20, lv: 2, pw: 38.68
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Clock Network 'clk~clk' with 19 loads will be considered for retiming optimization.
+[EFX-0000 INFO] ... Performed 2 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 1 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] EFX_ADD                 : 	15
+[EFX-0000 INFO] EFX_LUT4                : 	5
+[EFX-0000 INFO] EFX_FF                  : 	23
+[EFX-0000 INFO] EFX_GBUFCE              : 	1
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:32:06
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0012 VERI-INFO] compiling module 'PMOD_DTx2_Driver' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0200 WARNING] Removing redundant signal : seven_segment[6:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:21)
+[EFX-0200 WARNING] Removing redundant signal : seven_segment.value[3:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:22)
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[0]' is tied to constant (=1).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[1]' is tied to constant (=1).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[2]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[3]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit2[0]' is tied to constant (=1).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit2[1]' is tied to constant (=1).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit2[2]' is tied to constant (=1).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit2[3]' is tied to constant (=0).
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Clock Network 'clk' with 19 loads will be considered for sequential optimization.
+[EFX-0000 INFO] ... Sequential Optimization deduced 1 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 1s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 5, ed: 20, lv: 2, pw: 38.70
+[EFX-0000 INFO] ... LUT mapping end (Real time : 0s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Clock Network 'clk~clk' with 19 loads will be considered for retiming optimization.
+[EFX-0000 INFO] ... Performed 2 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 1 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] EFX_ADD                 : 	15
+[EFX-0000 INFO] EFX_LUT4                : 	5
+[EFX-0000 INFO] EFX_FF                  : 	23
+[EFX-0000 INFO] EFX_GBUFCE              : 	1
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:34:32
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0012 VERI-INFO] compiling module 'counterHex' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\counterHex.v:1)
+[EFX-0012 VERI-INFO] compiling module 'PMOD_DTx2_Driver' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0200 WARNING] Removing redundant signal : seven_segment[6:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:21)
+[EFX-0200 WARNING] Removing redundant signal : seven_segment.value[3:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:22)
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[0]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[1]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[2]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[3]' is tied to constant (=0).
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "counterHex" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "counterHex" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Clock Network 'clk' with 53 loads will be considered for sequential optimization.
+[EFX-0000 INFO] ... Sequential Optimization deduced 11 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 23, ed: 88, lv: 3, pw: 113.40
+[EFX-0000 INFO] ... LUT mapping end (Real time : 1s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Clock Network 'clk~clk' with 52 loads will be considered for retiming optimization.
+[EFX-0000 INFO] ... Performed 1 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 1 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] EFX_ADD                 : 	38
+[EFX-0000 INFO] EFX_LUT4                : 	23
+[EFX-0000 INFO] EFX_FF                  : 	56
+[EFX-0000 INFO] EFX_GBUFCE              : 	1
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:36:15
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0012 VERI-INFO] compiling module 'counterHex' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\counterHex.v:1)
+[EFX-0012 VERI-INFO] compiling module 'PMOD_DTx2_Driver' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0200 WARNING] Removing redundant signal : seven_segment[6:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:35)
+[EFX-0200 WARNING] Removing redundant signal : seven_segment.value[3:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:36)
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[0]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[1]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[2]' is tied to constant (=0).
+[EFX-0266 INFO] Module Instance 'display' input pin 'digit1[3]' is tied to constant (=0).
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "counterHex" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "counterHex" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Clock Network 'clk' with 53 loads will be considered for sequential optimization.
+[EFX-0000 INFO] ... Sequential Optimization deduced 10 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 23, ed: 88, lv: 3, pw: 113.31
+[EFX-0000 INFO] ... LUT mapping end (Real time : 1s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Clock Network 'clk~clk' with 52 loads will be considered for retiming optimization.
+[EFX-0000 INFO] ... Performed 1 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0011 VERI-WARNING] Input/inout port BUTTON[1] is unconnected. Place and route may remove this unconnected port. (VDB-8003) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:3)
+[EFX-0011 VERI-WARNING] Found 1 warnings in the post-synthesis netlist. 
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] EFX_ADD                 : 	38
+[EFX-0000 INFO] EFX_LUT4                : 	23
+[EFX-0000 INFO] EFX_FF                  : 	56
+[EFX-0000 INFO] EFX_GBUFCE              : 	1
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:38:55
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0012 VERI-INFO] compiling module 'counterHex' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\counterHex.v:1)
+[EFX-0011 VERI-WARNING] actual bit length 4 differs from formal bit length 8 for port 'value' (VERI-1330) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:16)
+[EFX-0012 VERI-INFO] compiling module 'PMOD_DTx2_Driver' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:1)
+[EFX-0010 VERI-ERROR] index 4 is out of range [3:0] for 'count' (VERI-1216) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:22)
+[EFX-0012 VERI-INFO] module 'main' remains a black box due to errors in its contents (VERI-1073) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:39:03
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0012 VERI-INFO] compiling module 'counterHex' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\counterHex.v:1)
+[EFX-0011 VERI-WARNING] actual bit length 4 differs from formal bit length 8 for port 'value' (VERI-1330) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:16)
+[EFX-0012 VERI-INFO] compiling module 'PMOD_DTx2_Driver' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:1)
+[EFX-0010 VERI-ERROR] index 4 is out of range [3:0] for 'count' (VERI-1216) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:22)
+[EFX-0012 VERI-INFO] module 'main' remains a black box due to errors in its contents (VERI-1073) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0021 ERROR] Elaboration of module 'main' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:39:20
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0012 VERI-INFO] compiling module 'counterHex' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\counterHex.v:1)
+[EFX-0012 VERI-INFO] compiling module 'PMOD_DTx2_Driver' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0200 WARNING] Removing redundant signal : seven_segment.value[3:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:36)
+[EFX-0200 WARNING] Removing redundant signal : seven_segment[6:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:35)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "counterHex" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "counterHex" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Clock Network 'clk' with 57 loads will be considered for sequential optimization.
+[EFX-0000 INFO] ... Sequential Optimization deduced 3 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 35, ed: 132, lv: 3, pw: 143.86
+[EFX-0000 INFO] ... LUT mapping end (Real time : 1s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Clock Network 'clk~clk' with 57 loads will be considered for retiming optimization.
+[EFX-0000 INFO] ... Performed 8 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] EFX_ADD                 : 	45
+[EFX-0000 INFO] EFX_LUT4                : 	35
+[EFX-0000 INFO] EFX_FF                  : 	90
+[EFX-0000 INFO] EFX_GBUFCE              : 	1
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2026 00:41:03
+///////////////////////////////////
+
+[EFX-0012 VERI-INFO] default VHDL library search path is now "C:/Efinity/2026.1/sim_models/vhdl/packages/vhdl_2008" (VHDL-1504) 
+[EFX-0012 VERI-INFO] compiling module 'main' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:1)
+[EFX-0012 VERI-INFO] compiling module 'counterHex' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\counterHex.v:1)
+[EFX-0012 VERI-INFO] compiling module 'PMOD_DTx2_Driver' (VERI-1018) (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:1)
+[EFX-0000 INFO] ... Setting Synthesis Option: mode=speed
+[EFX-0000 INFO] ... Pre-synthesis checks begin
+[EFX-0256 WARNING] The primary output port 'LEDY[3]' wire 'LEDY[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[2]' wire 'LEDY[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'LEDY[1]' wire 'LEDY[1]' is not driven.
+[EFX-0200 WARNING] Removing redundant signal : seven_segment.value[3:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:36)
+[EFX-0200 WARNING] Removing redundant signal : seven_segment[6:0]. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\PMOD_DTx2_Driver.v:35)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[3]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[2]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net/port 'LEDY[1]' in module 'main'. (C:\Goncalo\Software\EFINIX\Projects\PMOD_DTx2\main.v:4)
+[EFX-0000 INFO] ... Pre-synthesis checks end (Real time : 0s)
+[EFX-0000 INFO] ... NameSpace init begin
+[EFX-0000 INFO] ... NameSpace init end (Real time : 0s)
+[EFX-0000 INFO] ... Mapping design "main"
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "counterHex" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "counterHex" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "PMOD_DTx2_Driver" end (Real time : 0s)
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" begin
+[EFX-0000 INFO] ... Hierarchical pre-synthesis "main" end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Flat synthesis begin
+[EFX-0000 INFO] ... Flat synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... Flat optimizations begin
+[EFX-0000 INFO] ... Flat optimizations end (Real time : 0s)
+[EFX-0000 INFO] ... Check and break combinational loops begin
+[EFX-0000 INFO] ... Check and break combinational loops end (Real time : 0s)
+[EFX-0000 INFO] ... Sequential Optimization begin
+[EFX-0000 INFO] ... Clock Network 'clk' with 57 loads will be considered for sequential optimization.
+[EFX-0000 INFO] ... Sequential Optimization deduced 3 equivalent points.
+[EFX-0000 INFO] ... Sequential Optimization end (Real time : 0s)
+[EFX-0000 INFO] ... Setup for logic synthesis begin
+[EFX-0000 INFO] ... Setup for logic synthesis end (Real time : 0s)
+[EFX-0000 INFO] ... LUT mapping begin
+[EFX-0000 INFO] ... LS, strategy: 3, nd: 35, ed: 132, lv: 3, pw: 143.90
+[EFX-0000 INFO] ... LUT mapping end (Real time : 1s)
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation begin
+[EFX-0000 INFO] ... Post-synthesis Verific netlist creation end (Real time : 0s)
+[EFX-0000 INFO] ... Postmap Retiming Optimization begin
+[EFX-0000 INFO] ... Using advanced retiming technique.
+[EFX-0000 INFO] ... Clock Network 'clk~clk' with 57 loads will be considered for retiming optimization.
+[EFX-0000 INFO] ... Performed 8 retime moves.
+[EFX-0000 INFO] ... Postmap Retiming Optimization end (Real time : 0s)
+[EFX-0000 INFO] Resource Summary 
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] EFX_ADD                 : 	45
+[EFX-0000 INFO] EFX_LUT4                : 	35
+[EFX-0000 INFO] EFX_FF                  : 	90
+[EFX-0000 INFO] EFX_GBUFCE              : 	1
+[EFX-0000 INFO] ======================================= 
+[EFX-0000 INFO] ... Post-Map Verilog Writer begin
+[EFX-0000 INFO] ... Post-Map Verilog Writer end (Real time : 0s)
