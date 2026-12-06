@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "593D107X9010D2TE3") (type "KiCad") (uri "${KIPRJMOD}/components/CAP_593D107X9010D2TE3/593D107X9010D2TE3.kicad_sym") (options "") (descr ""))
+	(lib (name "LM2663MX_NOPB") (type "KiCad") (uri "${KIPRJMOD}/components/LM2663MX_NOPB/LM2663MX_NOPB.kicad_sym") (options "") (descr ""))
+	(lib (name "SJ2-35863B1-SMT-TR") (type "KiCad") (uri "${KIPRJMOD}/components/SJ2-35863B1-SMT-TR/SJ2-35863B1-SMT-TR.kicad_sym") (options "") (descr ""))
+	(lib (name "OPA1652AIDGK") (type "KiCad") (uri "${KIPRJMOD}/components/OPA1652AIDGK/OPA1652AIDGK.kicad_sym") (options "") (descr ""))
+	(lib (name "AD831APZ") (type "KiCad") (uri "${KIPRJMOD}/components/AD831APZ/AD831APZ.kicad_sym") (options "") (descr ""))
+	(lib (name "PSA-39plus") (type "KiCad") (uri "${KIPRJMOD}/components/PSA-39plus/PSA-39plus.kicad_sym") (options "") (descr ""))
+	(lib (name "PM1812-470J") (type "KiCad") (uri "${KIPRJMOD}/components/PM1812-470J/PM1812-470J.kicad_sym") (options "") (descr ""))
+)

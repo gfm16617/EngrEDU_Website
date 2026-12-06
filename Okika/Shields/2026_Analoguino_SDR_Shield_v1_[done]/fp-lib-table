@@ -1,0 +1,11 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Arduino_MountingHole") (type "KiCad") (uri "${KIPRJMOD}/Arduino_MountingHole.pretty") (options "") (descr ""))
+	(lib (name "CAPPM7343X310N") (type "KiCad") (uri "${KIPRJMOD}/components/CAP_593D107X9010D2TE3/CAPPM7343X310N.pretty") (options "") (descr ""))
+	(lib (name "LM2663MX_NOPB") (type "KiCad") (uri "${KIPRJMOD}/components/LM2663MX_NOPB/LM2663MX_NOPB.pretty") (options "") (descr ""))
+	(lib (name "SJ2-35863B1-SMT-TR") (type "KiCad") (uri "${KIPRJMOD}/components/SJ2-35863B1-SMT-TR/SJ2-35863B1-SMT-TR.pretty") (options "") (descr ""))
+	(lib (name "OPA1652AIDGK") (type "KiCad") (uri "${KIPRJMOD}/components/OPA1652AIDGK/OPA1652AIDGK.pretty") (options "") (descr ""))
+	(lib (name "AD831APZ") (type "KiCad") (uri "${KIPRJMOD}/components/AD831APZ/AD831APZ.pretty") (options "") (descr ""))
+	(lib (name "PSA-39plus") (type "KiCad") (uri "${KIPRJMOD}/components/PSA-39plus/PSA-39plus.pretty") (options "") (descr ""))
+	(lib (name "PM1812-470J") (type "KiCad") (uri "${KIPRJMOD}/components/PM1812-470J/PM1812-470J.pretty") (options "") (descr ""))
+)

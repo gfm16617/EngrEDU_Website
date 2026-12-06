@@ -1,0 +1,51 @@
+### Footprint positions - created on 2026-07-16T23:52:08 ###
+### Printed by KiCad version 10.0.3
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                  Package                                             PosX       PosY       Rot  Side
+J1        Power                PinSocket_1x08_P2.54mm_Vertical                  27.9400     2.5400  -90.0000  bottom
+J2        Digital/PWM          PinSocket_1x10_P2.54mm_Vertical                  18.7960    50.8000  -90.0000  bottom
+J3        Analog               PinSocket_1x06_P2.54mm_Vertical                  50.8000     2.5400  -90.0000  bottom
+J4        Digital/PWM          PinSocket_1x08_P2.54mm_Vertical                  45.7200    50.8000  -90.0000  bottom
+C7        0.1uF                C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      36.4396    14.5984    0.0000  top
+C8        0.1uF                C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      24.2824    24.6634  180.0000  top
+C9        100nF                C_0805_2012Metric                                17.5666     8.2042    0.0000  top
+C10       0.1uF                C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      23.1808    17.6171  -90.0000  top
+C17       0.1uF                C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      56.1594    15.4725   90.0000  top
+C18       0.1uF                C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      46.8787     9.7536   90.0000  top
+C21       0.01uF               C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      16.2974    13.0236  180.0000  top
+C36       22p                  C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      20.5274    23.1758  -90.0000  top
+C43       22p                  C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      20.5274    18.8578   90.0000  top
+D1        SD103AWS             SOD2513X120N                                      9.6520    12.5984    0.0000  top
+D3        PWR_LED              LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder    60.7568    10.2108  -90.0000  top
+D4        LED1                 LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder    24.2312     8.6952    0.0000  top
+D5        LED1                 LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder    29.5738     8.6614  180.0000  top
+D8        LED1                 LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder    35.4748     8.6614    0.0000  top
+J6        MIDI_JACK_CONN       SJ235863B1SMTTR                                   6.1742    25.2368    0.0000  top
+J7        AUDIO_IN_JACK_CONN   SJ235863B1SMTTR                                   6.1414    38.8366    0.0000  top
+J8        Conn_01x04           PinHeader_1x04_P2.54mm_Vertical                  43.1546    21.8440    0.0000  top
+J9        AUDIO_OUT_JACK_CONN  SJ235863B1SMTTR                                  62.4078    38.9636  180.0000  top
+R14       0                    R_0805_2012Metric                                11.6332    16.5354  -90.0000  top
+R15       0                    R_0805_2012Metric                                 5.4610    16.5608  -90.0000  top
+R16       0                    R_0805_2012Metric                                 9.3980    16.5608  -90.0000  top
+R17       0                    R_0805_2012Metric                                 3.2004    16.5608  -90.0000  top
+R18       220                  R_0805_2012Metric                                 5.5118    12.7762  -90.0000  top
+R19       270                  R_0805_2012Metric                                17.5514     3.7084   90.0000  top
+R20       10k                  R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      27.3464    27.0952  -90.0000  top
+R21       1k                   R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      58.5470    10.2362   90.0000  top
+R22       1k                   R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      24.2476    10.9050  180.0000  top
+R23       1k                   R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      29.5484    10.9474    0.0000  top
+R24       1k                   R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      35.4584    10.9220  180.0000  top
+RV3       100k                 Potentiometer_Alps_RK09K_Single_Vertical         17.9020    30.6428   90.0000  top
+RV4       100k                 Potentiometer_Alps_RK09K_Single_Vertical         31.6967    35.5082   90.0000  top
+RV5       100k                 Potentiometer_Alps_RK09K_Single_Vertical         45.6330    30.7340   90.0000  top
+SW2       TACT_SW_1            SW_SKRPACE010                                    51.2396    26.3480    0.0000  top
+SW3       TACT_SW_2            SW_SKRPACE010                                    61.5012    26.4242    0.0000  top
+SW4       TACT_SW_3            SW_SKRPACE010                                    51.2304    19.7866    0.0000  top
+SW5       uP_RESET             SW_SWT7015-006010SSA_REVA                        16.2980    15.6906    0.0000  top
+SW6       TACT_SW_4            SW_SKRPACE010                                    61.6458    19.9136    0.0000  top
+U4        H11L1SR2M            H11L1SR2M                                         9.8044     5.6134    0.0000  top
+U5        STM32F303K6Tx        LQFP-32_7x7mm_P0.8mm                             29.9974    19.4818    0.0000  top
+U6        LD1117S33TR_SOT223   SOT-223-3_TabPin2                                52.7050    10.9982    0.0000  top
+Y3        16MHz                Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm         17.4540    20.9914  -90.0000  top
+## End

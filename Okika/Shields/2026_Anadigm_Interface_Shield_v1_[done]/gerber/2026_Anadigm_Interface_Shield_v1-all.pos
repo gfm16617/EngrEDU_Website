@@ -1,0 +1,47 @@
+### Footprint positions - created on 2026-07-27T20:03:01 ###
+### Printed by KiCad version 10.0.3
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                          Package                                             PosX       PosY       Rot  Side
+J1        Power                        PinSocket_1x08_P2.54mm_Vertical                  27.9400     2.5400  -90.0000  bottom
+J2        Digital/PWM                  PinSocket_1x10_P2.54mm_Vertical                  18.7960    50.8000  -90.0000  bottom
+J3        Analog                       PinSocket_1x06_P2.54mm_Vertical                  50.8000     2.5400  -90.0000  bottom
+J4        Digital/PWM                  PinSocket_1x08_P2.54mm_Vertical                  45.7200    50.8000  -90.0000  bottom
+C1        100uF                        CAPPM7343X310N                                   44.9072    18.6944   90.0000  top
+C2        100uF                        CAPPM7343X310N                                   31.1150    18.6956   90.0000  top
+C13       0.1uF                        C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      49.4538     7.5184  180.0000  top
+C14       0.1uF                        C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      59.5884    11.5570  -90.0000  top
+C44       0.1uF                        C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      15.3162     5.5372   90.0000  top
+C45       0.1uF                        C_0805_2012Metric_Pad1.18x1.45mm_HandSolder      24.6634     5.9436  -90.0000  top
+D2        USB_LED                      LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder    13.4874    17.4752   90.0000  top
+D3        3V3_LED                      LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder    64.2874    11.5406  -90.0000  top
+D4        N3V3_LED                     LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder    36.1188    22.7584    0.0000  top
+D6        TX_LED                       LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder    22.5552    15.2146   90.0000  top
+D7        RX_LED                       LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder    17.6276    15.2908   90.0000  top
+F1        PTCSMD                       Fuse_1812_4532Metric                              6.4516    16.9926    0.0000  top
+IC2       LM2663MX_NOPB                SOIC127P600X175-8N                               38.0492    18.3896  180.0000  top
+J5        USB_C_Receptacle_USB2.0_14P  USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A           3.7338     9.2329  -90.0000  top
+J7        AUDIO_IN_JACK_CONN           SJ235863B1SMTTR                                   6.1414    38.8366    0.0000  top
+J8        ROUTE_IN                     PinHeader_1x03_P2.54mm_Vertical                  10.7950    28.1432    0.0000  top
+J9        AUDIO_OUT_JACK_CONN          SJ235863B1SMTTR                                  62.4078    38.9636  180.0000  top
+J11       SINGLE_IN                    SMA_Amphenol_132289_EdgeMount                     2.8473    25.2117  180.0000  top
+J12       ROUTE_OUT                    PinHeader_1x03_P2.54mm_Vertical                  56.6928    27.9400    0.0000  top
+J13       SINGLE_OUT                   SMA_Amphenol_132289_EdgeMount                    65.6361    25.3387    0.0000  top
+J14       FPAA_PINS_1                  PinHeader_1x10_P2.54mm_Vertical                  18.7198    42.1386   90.0000  top
+J15       FPAA_PINS_2                  PinHeader_1x08_P2.54mm_Vertical                  34.9250    38.1254   90.0000  top
+J16       FPAA_PINS_3                  PinHeader_1x08_P2.54mm_Vertical                  27.9400    11.2268   90.0000  top
+J17       POWER_RAIL_P                 PinHeader_2x03_P2.54mm_Vertical                  43.6626    28.5700   90.0000  top
+J18       POWER_RAIL_N                 PinHeader_2x03_P2.54mm_Vertical                  24.4602    28.5700   90.0000  top
+J19       ANALOG_CONN                  PinHeader_1x03_P2.54mm_Vertical                  61.1294     7.6624   90.0000  top
+R1        1k                           R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      11.0744    17.3990  -90.0000  top
+R3        22R                          R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      11.9888    10.4902    0.0000  top
+R4        22R                          R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      11.9888     8.3566    0.0000  top
+R6        1k                           R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      62.0268    11.5570   90.0000  top
+R7        5.1k                         R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      11.9888    12.6238  180.0000  top
+R8        5.1k                         R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      11.9634     6.1976    0.0000  top
+R10       270                          R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      22.5806    19.2208   90.0000  top
+R11       270                          R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      17.6784    19.1676   90.0000  top
+R16       1k                           R_0805_2012Metric_Pad1.20x1.40mm_HandSolder      40.1320    22.7330    0.0000  top
+U1        FT231XS                      SSOP-20_3.9x8.7mm_P0.635mm                       19.9644     7.3152    0.0000  top
+U6        LD1117S33TR_SOT223           SOT-223-3_TabPin2                                53.7972    12.4206    0.0000  top
+## End
